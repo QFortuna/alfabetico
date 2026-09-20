@@ -1,0 +1,159 @@
+:root {
+  --colore-esterna: #ffd166;
+  --colore-interna: #06d6a0;
+  --colore-centro: #ef476f;
+  --linea: #1b1b1f;
+  --sfondo: #fafafa;
+  --testo: #1b1b1f;
+  --pannello-sfondo: #ffffff;
+  --pannello-bordo: #ddd;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--sfondo);
+  color: var(--testo);
+}
+
+header {
+  text-align: center;
+  padding: 1.2rem 1rem 0.4rem;
+}
+
+h1 {
+  margin: 0 0 0.3rem;
+  font-size: 1.6rem;
+}
+
+.sottotitolo {
+  margin: 0 auto;
+  max-width: 34rem;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 1rem;
+}
+
+.figura-wrap {
+  flex: 1 1 420px;
+  max-width: 560px;
+}
+
+#figura {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.cella {
+  stroke: var(--linea);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+  cursor: pointer;
+  transition: filter 0.15s ease, transform 0.15s ease;
+  transform-origin: center;
+}
+
+.cella.esterna { fill: var(--colore-esterna); }
+.cella.interna { fill: var(--colore-interna); }
+.cella.centro { fill: var(--colore-centro); }
+
+.cella:hover,
+.cella:focus-visible {
+  filter: brightness(0.92);
+  outline: none;
+}
+
+.cella.attiva {
+  stroke: #000;
+  stroke-width: 3;
+  filter: brightness(0.85);
+}
+
+.etichetta {
+  font-weight: 700;
+  fill: var(--testo);
+  pointer-events: none;
+  user-select: none;
+}
+
+.numero {
+  font-weight: 600;
+  fill: var(--testo);
+  opacity: 0.75;
+  pointer-events: none;
+  user-select: none;
+}
+
+#pannello {
+  flex: 0 0 260px;
+  min-height: 180px;
+  background: var(--pannello-sfondo);
+  border: 1px solid var(--pannello-bordo);
+  border-radius: 12px;
+  padding: 1.2rem;
+}
+
+.pannello-vuoto {
+  color: #888;
+  font-size: 0.95rem;
+}
+
+#pannello .grande {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1;
+  margin: 0 0 0.3rem;
+}
+
+#pannello .numero-grande {
+  font-size: 1.1rem;
+  color: #666;
+  margin: 0 0 0.8rem;
+}
+
+#pannello .spiegazione {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+footer {
+  padding: 0.5rem 1rem 1.5rem;
+}
+
+.legenda {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.2rem;
+  padding: 0;
+  margin: 0;
+  font-size: 0.85rem;
+  color: #444;
+}
+
+.chip {
+  display: inline-block;
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 3px;
+  margin-right: 0.35rem;
+  vertical-align: -0.1rem;
+  border: 1px solid var(--linea);
+}
+
+.chip.esterna { background: var(--colore-esterna); }
+.chip.interna { background: var(--colore-interna); }
+.chip.centro { background: var(--colore-centro); }

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alfabetico — l'alfabeto sull'orologio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Alfabetico</h1>
+    <p class="sottotitolo">Le 26 lettere disposte come le ore di un orologio: 1–12 sulla punta, 13–24 subito dentro, 25–26 al centro.</p>
+  </header>
+
+  <main>
+    <section class="figura-wrap">
+      <svg id="figura" viewBox="0 0 600 600" role="img" aria-label="Ruota con le 26 lettere dell'alfabeto"></svg>
+    </section>
+
+    <aside id="pannello" aria-live="polite">
+      <div class="pannello-vuoto">
+        <p>Tocca o clicca una cella.</p>
+        <p>Oppure premi una lettera sulla tastiera.</p>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    <ul class="legenda">
+      <li><span class="chip esterna"></span> ore 1–12 (A–L)</li>
+      <li><span class="chip interna"></span> 13–24 (M–X)</li>
+      <li><span class="chip centro"></span> 25–26 (Y–Z)</li>
+    </ul>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
