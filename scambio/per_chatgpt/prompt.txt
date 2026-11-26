@@ -1,8 +1,0 @@
-GitHub: repository QFortuna/alfabetico, branch main. Inquadratura per il Reel di «Scelga lei», in questa chat.
-Apri il file prompt_inquadratura.txt nelle fonti del progetto e seguilo passo per passo. Non c'è uno zip: i ritagli sono due file PNG su GitHub, in scambio/per_chatgpt/ (k02_t3,6s_v2.png e k03_t5,5s_v3.png). Usa questi al posto dello zip.
-
-Elenco dei ritagli (pagina 07_pagina.png):
-- k02_t3,6s_v2.png — vignetta 2: Ada seduta che legge il foglio, la collana di metallo, la blusa a pois; dietro la finestra con la pioggia, l'orologio e lo scaffale; in basso a sinistra le mani di Bruno. Personaggi del cast: Ada (personaggio.Ada.webp).
-- k03_t5,5s_v3.png — vignetta 3: Bruno seduto di fronte, le mani ferme sul piano, la sigaretta elettronica nel taschino; sul piano il foglio con la penna e la mano di Ada a destra; dietro la vetrata sul capannone buio. Personaggi del cast: Bruno (personaggio.Bruno.webp).
-
-Consegna diversa dal prompt: non fare uno zip. Salva ogni file _hd in PNG in scambio/da_chatgpt/2026-11-26_scelga_lei/hd/ (k02_t3,6s_v2_hd.png, k03_t5,5s_v3_hd.png), poi git pull, commit e push. In chat scrivi solo i percorsi, le misure finali e se il push è riuscito.
