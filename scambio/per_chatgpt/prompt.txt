@@ -1,10 +1,8 @@
-GitHub: repository QFortuna/alfabetico, branch main. Correzione della pagina di «Scelga lei» (06_pagina.png, l'ultima che hai creato), in questa chat.
-Da GitHub leggi solo scambio/per_chatgpt/errori_pagina.jpg: è una mappa con un riquadro rosso numerato, nella vignetta 4. Non correggere quell'immagine e non copiare riquadri, numeri o linee: correggi l'ultima pagina che hai creato in questa chat.
-Cartella di arrivo: scambio/da_chatgpt/2026-11-26_scelga_lei/, file 07_pagina.png (se servono altri giri: 08_pagina.png, 09_pagina.png…).
+GitHub: repository QFortuna/alfabetico, branch main. Inquadratura per il Reel di «Scelga lei», in questa chat.
+Apri il file prompt_inquadratura.txt nelle fonti del progetto e seguilo passo per passo. Lo zip dei ritagli non è allegato: leggilo da GitHub, scambio/per_chatgpt/ritagli.zip.
 
-Cambia solo:
-1. Dentro il riquadro 1 (vignetta 4, Ettore sulla porta): oltre alla coppola nella mano sinistra, Ettore tiene con la mano destra una cartellina sottile e chiara con dentro il suo curriculum, appoggiata al petto, ben visibile contro la luce del corridoio. Deve capirsi al primo sguardo che è il prossimo candidato. La cartellina e il foglio sono bianchi, senza scritte.
+Elenco dei ritagli (pagina 07_pagina.png):
+- k02_t3,6s_v2.png — vignetta 2: Ada seduta che legge il foglio, la collana di metallo, la blusa a pois; dietro la finestra con la pioggia, l'orologio e lo scaffale; in basso a sinistra le mani di Bruno. Personaggi del cast: Ada (personaggio.Ada.webp).
+- k03_t5,5s_v3.png — vignetta 3: Bruno seduto di fronte, le mani ferme sul piano, la sigaretta elettronica nel taschino; sul piano il foglio con la penna e la mano di Ada a destra; dietro la vetrata sul capannone buio. Personaggi del cast: Bruno (personaggio.Bruno.webp).
 
-Tieni identici: tutto quello che sta fuori dal riquadro e le vignette 1, 2 e 3; in vignetta 4 la stessa inquadratura, Bruno seduto, Ada alla porta con il suo gesto, la luce, il volto, il cappotto, l'orologio e la coppola di Ettore; stile a inchiostro, formato verticale 9:16.
-
-Prima di salvare, controlla tu stesso la correzione sull'immagine. Se non è riuscita, rifai e controlla di nuovo; salva solo quando è giusta.
+Consegna diversa dal prompt: non fare uno zip. Salva ogni file _hd in PNG in scambio/da_chatgpt/2026-11-26_scelga_lei/hd/ (k02_t3,6s_v2_hd.png, k03_t5,5s_v3_hd.png), poi git pull, commit e push. In chat scrivi solo i percorsi, le misure finali e se il push è riuscito.
