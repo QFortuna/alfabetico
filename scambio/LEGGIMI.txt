@@ -5,7 +5,7 @@ Due repository, due compiti
 - QFortuna/fumetti-archivio (privato): solo archivio (sorgenti, personaggi, suoni, fumetti finiti). ChatGPT non lo legge.
 
 Cartelle
-- scambio/per_chatgpt/ — Claude mette qui i file del fumetto in corso: prompt.txt, scena_blender.py (il codice della scena), la pianta delle camere. Ogni invio sostituisce i file precedenti.
+- scambio/per_chatgpt/ — Claude mette qui i file del fumetto in corso: prompt.txt, scena_blender.py (il codice della scena), scheletro.avif (l'immagine dello scheletro), la pianta delle camere. ChatGPT disegna dal codice, che ha più informazioni; l'immagine dello scheletro serve solo per il controllo finale della pagina (regola del 26/11/2026). Ogni invio sostituisce i file precedenti.
 - scambio/da_chatgpt/<AAAA-MM-GG>_<titolo>/ — ChatGPT salva qui, in PNG, ogni immagine che crea o corregge (<NN>_<cosa>.png). La cartella la scrive prompt.txt.
 
 Come funziona
