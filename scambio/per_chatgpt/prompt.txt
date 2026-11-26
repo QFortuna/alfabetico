@@ -1,0 +1,23 @@
+CORREZIONE — fumetto «Scelga lei», solo la vignetta 4
+
+FILE (in questa cartella, scambio/per_chatgpt/)
+- vignetta4.avif: la vignetta da correggere (941×414 px).
+- errori_vignetta4.jpg: la stessa vignetta, con un riquadro rosso sull'errore.
+- vignetta1.avif: solo riferimento, per vedere dove sta la lampada nella stessa stanza.
+
+ERRORE (riquadro rosso)
+La lampada da tavolo è attaccata alla spalla sinistra di Bruno, all'angolo in fondo della scrivania; la base non si vede e il palo sembra spuntare da dietro la scrivania.
+
+Tieni identici: tutto il resto della vignetta 4 — Bruno, Ada, Ettore, porta, sedia, finestra, raccoglitori, foglio, penna, tazza, luce, inquadratura, stile del disegno.
+Cambia solo:
+1. La lampada sta in piedi sul piano della scrivania, nella metà in fondo, al centro del piano, staccata da Bruno, fra il foglio e la tazza; la base rotonda è ben visibile, appoggiata sul piano.
+2. Stessa lampada della vignetta 1: palo sottile, braccio snodato, testa a cupola abbassata verso il foglio, che fa il cerchio di luce bianca sul foglio.
+3. Dove prima c'era la lampada, accanto alla spalla di Bruno, si vede il fondo scuro della stanza.
+
+CONTROLLO
+Confronta il risultato con errori_vignetta4.jpg: fuori dal riquadro rosso e dalla nuova posizione della lampada non cambia niente. Se cambia altro, rifai. Al massimo 3 giri.
+
+CONSEGNA
+Con Python porta il risultato esattamente a 941×414 px.
+Salva in PNG in scambio/da_chatgpt/2026-11-26_scelga_lei/08_vignetta4.png, branch main, con git e curl.
+Scrivi in chat solo cosa hai corretto e se resta qualche errore.
