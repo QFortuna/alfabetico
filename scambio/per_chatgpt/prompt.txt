@@ -1,5 +1,5 @@
 GitHub: repository QFortuna/alfabetico, branch main. Inquadratura per il Reel di «Scelga lei», in questa chat.
-Apri il file prompt_inquadratura.txt nelle fonti del progetto e seguilo passo per passo. Lo zip dei ritagli non è allegato: leggilo da GitHub, scambio/per_chatgpt/ritagli.zip.
+Apri il file prompt_inquadratura.txt nelle fonti del progetto e seguilo passo per passo. Non c'è uno zip: i ritagli sono due file PNG su GitHub, in scambio/per_chatgpt/ (k02_t3,6s_v2.png e k03_t5,5s_v3.png). Usa questi al posto dello zip.
 
 Elenco dei ritagli (pagina 07_pagina.png):
 - k02_t3,6s_v2.png — vignetta 2: Ada seduta che legge il foglio, la collana di metallo, la blusa a pois; dietro la finestra con la pioggia, l'orologio e lo scaffale; in basso a sinistra le mani di Bruno. Personaggi del cast: Ada (personaggio.Ada.webp).
