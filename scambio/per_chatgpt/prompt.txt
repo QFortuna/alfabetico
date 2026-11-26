@@ -1,7 +1,7 @@
 GitHub: repository QFortuna/alfabetico, branch main, cartella scambio/per_chatgpt/. Due passi, uno dopo l'altro, in questa chat.
 I riferimenti dei personaggi (personaggio.Ettore.webp, personaggio.Nadia.webp, personaggio.Nico.webp) prendili dalle fonti del progetto. Da GitHub leggi scambio/per_chatgpt/scena_blender.py (le posizioni di persone e oggetti nella scena) e scambio/per_chatgpt/pianta_camere.avif (la pianta delle camere).
 Se allego un'immagine con i tre personaggi in piedi su fondo bianco, è il figurino già approvato: salta il passo 1 e usa quei vestiti.
-Non salvare nessuna immagine su GitHub: mostra il figurino e la pagina solo qui in chat.
+Cartella di arrivo: scambio/da_chatgpt/2026-11-26_scelga_lei/. Salva lì ogni immagine che crei (01_figurino.png, 02_pagina.png, poi le correzioni con i numeri dopo).
 
 PASSO 1 — FIGURINO
 Fai il figurino dei personaggi di questa storia.

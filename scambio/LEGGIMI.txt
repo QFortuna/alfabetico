@@ -5,20 +5,22 @@ Due repository, due compiti
 - QFortuna/fumetti-archivio (privato): solo archivio (sorgenti, personaggi, suoni, fumetti finiti). ChatGPT non lo legge.
 
 Cartelle
-- scambio/per_chatgpt/ — Claude mette qui i file del fumetto in corso: prompt.txt, scena_blender.py (il codice della scena), pianta_camere.avif (la pianta delle camere).
-- scambio/da_chatgpt/ — ChatGPT salva qui le immagini che crea.
+- scambio/per_chatgpt/ — Claude mette qui i file del fumetto in corso: prompt.txt, scena_blender.py (il codice della scena), la pianta delle camere. Ogni invio sostituisce i file precedenti.
+- scambio/da_chatgpt/<AAAA-MM-GG>_<titolo>/ — ChatGPT salva qui, in PNG, ogni immagine che crea o corregge (<NN>_<cosa>.png). La cartella la scrive prompt.txt.
 
 Come funziona
 - Myroslav scrive a ChatGPT solo «GitHub»: ChatGPT legge scambio/per_chatgpt/prompt.txt e lo esegue, leggendo i file che il prompt nomina.
 - Poi Myroslav scrive a Claude «guarda file».
 - Alla fine di ogni fumetto Claude copia i sorgenti nell'archivio privato e svuota scambio/per_chatgpt/ e scambio/da_chatgpt/: il repository è pubblico, quindi qui resta solo il lavoro in corso.
 
+Branch
+- Usare sempre main (il branch predefinito del repository è un altro).
+
 Regola delle immagini
 - Da Claude solo immagini leggere ma senza perdita visibile: AVIF (preferito), JPG o WebP, sotto 60 KB.
 - I personaggi ChatGPT li prende sempre dalle fonti del progetto ChatGPT (personaggio.<Nome>.webp).
 
 Limiti
-- ChatGPT legge solo file fino a 1 MB (limite dell'API di GitHub).
-- I commit di ChatGPT risultano fatti dall'account di Myroslav («Quarto Fortuna»).
+- ChatGPT lavora in modalità «Work» con git e curl, mai con il plugin GitHub (il plugin passa i file in base64 dentro la chat).
 
 Fonte unica delle regole: documento Cinema, 🏛️ Base › Documenti e strumenti › Buffer GitHub con ChatGPT.
