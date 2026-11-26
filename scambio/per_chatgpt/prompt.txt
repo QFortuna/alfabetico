@@ -1,11 +1,11 @@
-GitHub: repository QFortuna/alfabetico, branch main. Correzione del figurino di Bruno, Ada ed Ettore (03_figurino.png), in questa chat.
-Da GitHub leggi solo scambio/per_chatgpt/errori_figurino.jpg: è una mappa degli errori con un riquadro rosso numerato. Non correggere quell'immagine e non copiare riquadri, numeri o linee: correggi l'ultimo figurino che hai creato in questa chat.
-Cartella di arrivo: scambio/da_chatgpt/2026-11-26_scelga_lei/, file 05_figurino.png (se servono altri giri: 06_figurino.png, 07_figurino.png…).
-
-Tieni identici: lo stile del disegno, volti, capelli, corpi, altezze, pose e posizione dei tre personaggi; ogni capo e ogni segno fisso (sigaretta elettronica nel taschino, camicia chiara di Bruno, collana e blusa a pois di Ada, ballerine bianche con la punta nera, cappotto bagnato sulle spalle, cardigan, orologio e coppola di Ettore). Formato orizzontale 3:2, fondo bianco pieno.
+GitHub: repository QFortuna/alfabetico, branch main. Correzione della pagina di «Scelga lei» (04_pagina.png), in questa chat.
+Da GitHub leggi solo scambio/per_chatgpt/errori_pagina.jpg: è una mappa degli errori con due riquadri rossi numerati, tutti e due nella vignetta 2. Non correggere quell'immagine e non copiare riquadri, numeri o linee: correggi l'ultima pagina che hai creato in questa chat.
+Cartella di arrivo: scambio/da_chatgpt/2026-11-26_scelga_lei/, file 06_pagina.png (se servono altri giri: 07_pagina.png, 08_pagina.png…).
 
 Cambia solo:
-1. Riquadro 1, giubbotto di Bruno. Ora è pelle lucida con molti riflessi. Deve essere nappa opaca: nero pieno e morbido, senza riflessi lucidi, solo le cuciture e le pieghe disegnate a linea fine.
+1. Dentro il riquadro 1 (vignetta 2, Ada): ora tiene il foglio alzato davanti al viso con le due mani, la testa piegata e gli occhi quasi chiusi, in una posa teatrale. Deve essere un gesto semplice e quotidiano: Ada tiene il foglio con una sola mano, basso, poco sopra il piano della scrivania, il braccio un po' teso perché legge da lontano; la testa dritta, gli occhi aperti che guardano il foglio, un sopracciglio alzato e un mezzo sorriso secco. L'altra mano è appoggiata sul piano.
+2. Dentro il riquadro 2 (vignetta 2, Bruno di spalle): ora ha una giacca scura. Bruno porta la camicia chiara come nelle vignette 1 e 3, senza giacca; il suo giubbotto nero è appeso allo schienale della sua sedia.
 
-Prima di salvare, controlla tu stesso la correzione sull'immagine. Se non è riuscita, rifai e controlla di nuovo; salva solo quando è giusta.
-Poi mostra il figurino e aspetta il mio «ok». Quando scrivo «ok», apri scambio/per_chatgpt/prompt_fumetto.txt ed esegui solo il PASSO 2 (la pagina), con i vestiti del figurino corretto, e salva la pagina come scritto lì (04_pagina.png).
+Tieni identici: tutto quello che sta fuori dai riquadri e le vignette 1, 3 e 4; volti, capelli, vestiti, collana e blusa a pois di Ada, luce, inquadrature, stile a inchiostro, formato 9:16.
+
+Prima di salvare, controlla tu stesso le due correzioni sull'immagine. Se una non è riuscita, rifai e controlla di nuovo; salva solo quando tutte e due sono giuste.
