@@ -1,17 +1,25 @@
-GitHub: repository QFortuna/alfabetico, branch main. File da usare in scambio/per_chatgpt/: v1_attuale.png (3764×1664), v2_attuale.png (3764×1660), v3_attuale.png (3764×1652), v4_attuale.png (3764×1652), persona_1.png (la tecnica), persona_2.png (il responsabile). Cartella di arrivo: scambio/da_chatgpt/2026-11-27_il_conto_2/ (salva come 23_vignetta1.png, 24_vignetta2.png, 25_vignetta3.png, 26_vignetta4.png).
+GitHub: repository QFortuna/alfabetico, branch main. File da usare in scambio/per_chatgpt/: v1_attuale.png (3764×1664), v2_attuale.png (3764×1660), v3_attuale.png (3764×1652), v4_attuale.png (3764×1652), persona_1.png (la tecnica), persona_2.png (il responsabile). Cartella di arrivo: scambio/da_chatgpt/2026-11-27_il_conto_2/ (salva come 28_vignetta1.png, 29_vignetta2.png, 30_vignetta3.png, 31_vignetta4.png).
 
 Ci sono QUATTRO lavori, uno dopo l'altro. Quattro immagini separate, ognuna una vignetta sola; push dopo ognuna.
+In ogni lavoro cambia SOLO quello che è scritto. Tutto il resto identico: volti, pose, vestiti, luce, colori, inquadratura.
 
 ALTA RISOLUZIONE VERA (obbligatoria)
-Ogni immagine ha le stesse misure del suo file di partenza. Deve essere nitida in ogni zona, anche nei bordi e nelle figure piccole: contorni netti, volti chiari, mani con cinque dita, pieghe dei vestiti. Non ingrandire un'immagine piccola: un file sfocato o «stirato» non va bene. Prima del push misura con Python la misura e la nitidezza (media del laplaciano su tutta l'immagine e sulla metà sinistra): la metà sinistra deve essere nitida quanto la destra. Nella risposta scrivi misura e nitidezza di ogni file.
+Ogni immagine ha le stesse misure del suo file di partenza ed è nitida in ogni zona, anche nei bordi. Non ingrandire un'immagine piccola. Prima del push misura con Python misura e nitidezza (media del laplaciano sulla metà sinistra e sulla metà destra): le due metà devono essere nitide allo stesso modo. Nella risposta scrivi misura e nitidezza di ogni file.
 
-LAVORO 1 — VIGNETTA 1 (23_vignetta1.png)
-Parti da v1_attuale.png. La testa del responsabile ora è troppo piccola. Ingrandiscila di circa il 10%: una testa adulta normale, proporzionata al corpo, né grande né piccola. Bocca un po' aperta mentre parla, occhiali, capelli grigi e sguardo sull'orologio come adesso. Tutto il resto identico.
+LAVORO 1 — VIGNETTA 1 (28_vignetta1.png)
+Parti da v1_attuale.png. Il responsabile (a destra, guarda l'orologio) ora ha due colletti uno sopra l'altro. Deve avere un colletto solo: il colletto della camicia viola, aperto al collo, sopra il gilet. Nient'altro cambia.
 
-LAVORO 2 — VIGNETTA 2 (24_vignetta2.png) e LAVORO 4 — VIGNETTA 4 (26_vignetta4.png)
-Parti da v2_attuale.png e da v4_attuale.png. Adesso il busto della tecnica (persona_1.png) è troppo piatto. Deve avere un seno di misura media, naturale per una donna adulta della sua corporatura: la forma si vede sotto la tuta da lavoro chiusa, con le pieghe del tessuto che la seguono in modo credibile, senza enfasi, senza aderenza, senza scollatura. Né piatto né grande: a metà strada. Tutto il resto identico (viso, bocca, guanti, cintura, martello, stetoscopio, posa, il responsabile, motore, luce, colori, inquadratura).
+LAVORO 2 — VIGNETTA 2 (29_vignetta2.png)
+Parti da v2_attuale.png. Il martello nella mano destra della tecnica è storto. Disegnalo dritto: manico di legno diritto, testa d'acciaio perpendicolare al manico, centrata sulla sua punta; la mano con il guanto bianco lo stringe davvero. Stessa grandezza e stessa posizione di adesso.
 
-LAVORO 3 — VIGNETTA 3 (25_vignetta3.png)
-Parti da v3_attuale.png. Rifai la vignetta in alta risoluzione vera: oggi la metà sinistra è sfocata e stirata. Ridisegna con dettagli netti soprattutto il responsabile che salta indietro (viso di persona_2.png con occhiali e bocca spalancata, mani, gilet, scarpe), il carrello con il portatile, la porta con l'oblò, la mano con il guanto che porge la fattura. Stessa composizione, stesse pose, stessi colori: cambia solo la nitidezza.
+LAVORO 3 — VIGNETTA 3 (30_vignetta3.png)
+Parti da v3_attuale.png. Due correzioni:
+1. Le fiamme dai due scarichi hanno intorno un fumo drammatico: nuvole di fumo grigio-viola scuro che escono con le fiamme, si gonfiano dietro l'auto e salgono un po', illuminate di arancio dal fuoco. Il fumo non copre l'auto, la tecnica e il responsabile.
+2. Sul foglio (la fattura) che la tecnica porge: righe sottili scure che sembrano testo scritto, come scarabocchi orizzontali, una riga più corta in fondo. Nessuna lettera e nessun numero leggibile.
 
-Per tutti: solo giallo-arancio, blu-viola, nero e bianco. Nessun testo, nessun balloon. Controllo con Python: rimpicciolita, ogni immagine deve combaciare con il suo file di partenza, salvo la parte corretta.
+LAVORO 4 — VIGNETTA 4 (31_vignetta4.png)
+Parti da v4_attuale.png. Due correzioni:
+1. La tecnica (a destra) ha sotto la tuta la stessa camicia bianca delle vignette 2 e 3: un colletto bianco si vede nello scollo della tuta, intorno al collo.
+2. Sul foglio (la fattura) che il responsabile tiene in mano: righe sottili scure che sembrano testo scritto, come scarabocchi orizzontali, una riga più corta in fondo. Nessuna lettera e nessun numero leggibile.
+
+Per tutti: solo giallo-arancio, blu-viola, nero e bianco. Nessun testo leggibile, nessun balloon. Controllo con Python: rimpicciolita, ogni immagine deve combaciare con il suo file di partenza, salvo la parte corretta.
