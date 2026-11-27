@@ -3,7 +3,7 @@ GitHub: repository QFortuna/alfabetico, branch main. File da usare: scambio/per_
 Fai un fumetto di una pagina partendo dai file in scambio/per_chatgpt/. È una storia nuova: non riprendere niente della pagina «Il conto» fatta prima in questa chat (sala di controllo, vetro, contagiri).
 
 RIFERIMENTI
-Prima di tutto apri scambio/per_chatgpt/persona_1.png e scambio/per_chatgpt/persona_2.png. Sono due persone vere, fotografate in un'aula. Da ogni foto prendi volto, corpo, capelli, occhiali e vestiti: ognuno deve essere riconoscibile, identico in tutte le vignette, disegnato nello stile qui sotto (non fotografico). Dalle foto NON prendere la posa, la luce, l'aula e lo sfondo.
+Prima di tutto apri scambio/per_chatgpt/persona_1.png e scambio/per_chatgpt/persona_2.png. Sono due persone vere, fotografate in un'aula. Da ogni foto prendi volto, corpo, capelli e occhiali: ognuno deve essere riconoscibile, identico in tutte le vignette, disegnato nello stile qui sotto (non fotografico). Dalle foto NON prendere i vestiti, la posa, la luce, l'aula e lo sfondo: i vestiti sono da lavoro e sono scritti in PERSONAGGI.
 
 SCENA
 La forma della stanza, la posizione di ogni persona, mobile e oggetto, le pose, gli sguardi e le camere li prendi dal codice scambio/per_chatgpt/scena_blender.py: leggilo e usa le sue misure. Il codice ha più informazioni di un'immagine: per disegnare usa il codice, non l'immagine scheletro.png, che serve solo per il CONTROLLO. Luce, buio, atmosfera, materiali, persone e stile vengono al 100% dal testo.
@@ -20,7 +20,7 @@ Colore e contrasto
 Palette di due colori complementari, opposti sulla ruota dei colori: giallo-arancio caldo (circa #F5A21B) e blu-viola profondo (circa #3A2A8C), più il nero dell'inchiostro e il bianco della carta. Nessun altro colore: niente verde, niente rosso puro, niente grigi neutri.
 Il giallo-arancio è la luce: tutto quello che la luce colpisce. Il blu-viola è l'ombra: tutto quello che la luce non colpisce. Le ombre più profonde scendono nel nero pieno.
 Contrasto fortissimo, come nelle miniature di YouTube: colori saturi e pieni, mai spenti; il soggetto caldo si stacca netto dal fondo freddo. Il passaggio tra luce e ombra è breve e netto, con pochi toni intermedi, fatti con retini fini e tratteggio, mai sfumati.
-In ogni vignetta volto, capelli, vestiti e fondo hanno valori diversi: un volto giallo-arancio chiaro contro un fondo blu-viola scuro. I colori dei vestiti delle foto si traducono nella palette, ma il disegno dei vestiti resta quello delle foto.
+In ogni vignetta volto, capelli, vestiti e fondo hanno valori diversi: un volto giallo-arancio chiaro contro un fondo blu-viola scuro. I vestiti da lavoro hanno i colori della palette.
 Le superfici lucide (carrozzeria, metallo, scarichi) hanno riflessi quasi bianchi; quelle opache (lana, maglia, intonaco) restano piene.
 
 Due modi di usare l'inchiostro
@@ -43,8 +43,8 @@ LA STORIA SI DEVE CAPIRE SENZA PAROLE
 La supercar non parte; tutti ci hanno provato per ore con il computer, senza risultato. La tecnica ascolta il motore con lo stetoscopio, dà UN SOLO colpo di martello in un punto preciso, e il motore si accende con un ruggito. Poi presenta il conto. Ogni vignetta deve mostrare chiaramente il suo passo: la lunga attesa inutile (1), l'ascolto preciso (2), un colpo e il motore che esplode di vita (3), il conto e il punto esatto (4).
 
 PERSONAGGI
-- La tecnica (manichino magenta) è la donna di persona_1.png, chiamata quando nessuno riesce a far partire l'auto. Capelli chiari quasi bianchi a caschetto, viso sottile, come nella foto. Vestiti come nella foto: polo a righe larghe orizzontali chiare e scure, colletto bianco e bottoni sul davanti, pantaloni scuri, orologio al polso sinistro. Calma, precisa, mai di fretta: non sorride, non si stupisce.
-- Il responsabile (manichino blu) è l'uomo di persona_2.png, responsabile dell'officina. Capelli grigi corti, occhiali rettangolari scuri, viso magro, come nella foto. Vestiti come nella foto: maglione grigio chiaro a girocollo con il motivo a zigzag sul petto, il colletto della camicia azzurra, orologio al polso sinistro. Esasperato all'inizio, scettico nella 2, spaventato nella 3, sconvolto nella 4.
+- La tecnica (manichino magenta) è la donna di persona_1.png, chiamata quando nessuno riesce a far partire l'auto. Capelli chiari quasi bianchi a caschetto, viso sottile, come nella foto. Vestiti da lavoro: tuta intera da meccanico blu-viola scuro, con la cerniera davanti, le maniche arrotolate sotto il gomito e le ginocchia un po' consumate; dal colletto della tuta si vede il colletto bianco della sua polo; scarpe antinfortunistiche nere; orologio al polso sinistro; uno straccio nella tasca posteriore. Mani pulite, senza guanti. Calma, precisa, mai di fretta: non sorride, non si stupisce.
+- Il responsabile (manichino blu) è l'uomo di persona_2.png, responsabile dell'officina. Capelli grigi corti, occhiali rettangolari scuri, viso magro, come nella foto. Vestiti da lavoro: camicia azzurra con le maniche arrotolate, sopra un gilet da officina scuro con tante tasche e una penna nel taschino, pantaloni da lavoro grigi, scarpe antinfortunistiche nere, orologio al polso sinistro. Vestito da capo officina: pulito, senza macchie. Esasperato all'inizio, scettico nella 2, spaventato nella 3, sconvolto nella 4.
 
 LUOGO
 Officina italiana di supercar, fine novembre, tardo pomeriggio: fuori è già buio. Pavimento in resina segnato dalle gomme, pareti lavabili, plafoniere al soffitto.
