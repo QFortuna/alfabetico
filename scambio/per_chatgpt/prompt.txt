@@ -1,4 +1,4 @@
-GitHub: repository QFortuna/alfabetico, branch main. File da usare: scambio/per_chatgpt/scena_blender.py (aggiornato: vignetta 4 e camera 4 nuove), scambio/per_chatgpt/scheletro.png (aggiornato), scambio/per_chatgpt/pianta_camere.png (aggiornata), scambio/per_chatgpt/persona_1.png. Cartella di arrivo: scambio/da_chatgpt/2026-11-27_il_conto_2/ (salva come 04_il_conto_2.png).
+GitHub: repository QFortuna/alfabetico, branch main. File da usare: scambio/per_chatgpt/scena_blender.py (aggiornato: vignetta 4 e camera 4 nuove), scambio/per_chatgpt/scheletro.png (aggiornato), scambio/per_chatgpt/pianta_camere.png (aggiornata), scambio/per_chatgpt/persona_1.png. Cartella di arrivo: scambio/da_chatgpt/2026-11-27_il_conto_2/ (salva come 05_il_conto_2.png).
 
 Parti da 02_il_conto_2.png, la pagina con i capelli e il salto già corretti. Fai due cambi, tutto il resto resta identico.
 
