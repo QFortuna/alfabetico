@@ -1,4 +1,8 @@
-GitHub: repository QFortuna/alfabetico, branch main. File da usare: scambio/per_chatgpt/vignetta1_attuale.png (la vignetta 1, 941×416), scambio/per_chatgpt/k02_t1,0s_v1_hd.png (la parte destra della vignetta 1 già in alta risoluzione), scambio/per_chatgpt/persona_2.png. Cartella di arrivo: scambio/da_chatgpt/2026-11-27_il_conto_2/ (salva come 13_vignetta1.png).
+GitHub: repository QFortuna/alfabetico, branch main. File da usare: scambio/per_chatgpt/vignetta3_attuale.png (la vignetta 3, 941×413), scambio/per_chatgpt/k06_t8,6s_v3_hd.png (la parte sinistra della vignetta 3 già in alta risoluzione), scambio/per_chatgpt/persona_1.png, scambio/per_chatgpt/vignetta1_attuale.png (la vignetta 1, 941×416), scambio/per_chatgpt/k02_t1,0s_v1_hd.png (la parte destra della vignetta 1 già in alta risoluzione), scambio/per_chatgpt/persona_2.png. Cartella di arrivo: scambio/da_chatgpt/2026-11-27_il_conto_2/ (salva come 13_vignetta1.png e 14_vignetta3.png).
+
+Ci sono DUE lavori, uno dopo l'altro. Due immagini separate.
+
+LAVORO 1 — VIGNETTA 1
 
 Disegna SOLO la vignetta 1, come un'unica immagine orizzontale. Non disegnare la pagina e non disegnare le vignette 2, 3 e 4.
 
@@ -8,4 +12,11 @@ Disegna SOLO la vignetta 1, come un'unica immagine orizzontale. Non disegnare la
 2. Formato: stessa inquadratura e stesse proporzioni di vignetta1_attuale.png, ma 4 volte più grande: 3764×1664 pixel, con più dettagli (contorni netti, volti chiari, mani con cinque dita, riflessi puliti sull'auto). È lo stesso disegno, non un'immagine nuova. Per la parte destra usa come guida k02_t1,0s_v1_hd.png, ma con la testa del responsabile corretta.
 Tieni identici: la supercar con il cofano chiuso e il cavo della diagnosi, il carrello con il portatile e la croce, la tecnica alla porta con la cassetta, l'orologio a muro, il banco, lo scaffale, le plafoniere, la luce, i colori (solo giallo-arancio, blu-viola, nero e bianco) e lo stile dell'inchiostro.
 3. Controllo con Python: misura l'immagine; rimpicciolita a 941×416 deve combaciare con vignetta1_attuale.png, salvo il responsabile e il carrello, spostati e corretti. Se non combacia, rifalla. Se la misura non è 3764×1664, non deformarla e non tagliarla: scrivilo.
+Nessun testo, nessun balloon.
+
+LAVORO 2 — VIGNETTA 3 (salva come 14_vignetta3.png, push)
+Disegna SOLO la vignetta 3, come un'unica immagine orizzontale, 4 volte più grande di vignetta3_attuale.png: 3764×1652 pixel, con più dettagli. Per la parte sinistra usa come guida k06_t8,6s_v3_hd.png.
+1. Correggi il fumo: adesso il fumo sta per terra sotto la macchina, e non ha senso. Il fumo esce dagli scarichi insieme alle fiamme: nuvole dense e scure che partono proprio dalla bocca degli scarichi, avvolgono le fiamme e si allargano e salgono dietro la coda dell'auto, spinte all'indietro. Sotto l'auto e per terra davanti alle ruote niente fumo. Le fiamme restano il punto più chiaro della vignetta.
+Tieni identici: il responsabile che salta indietro, la tecnica che porge la fattura, il martello, la cintura, l'auto, il cofano, il carrello con il portatile, l'orologio, la luce, i colori (solo giallo-arancio, blu-viola, nero e bianco) e lo stile dell'inchiostro.
+2. Controllo con Python: misura l'immagine; rimpicciolita a 941×413 deve combaciare con vignetta3_attuale.png, salvo il fumo. Se la misura non è 3764×1652, non deformarla e non tagliarla: scrivilo.
 Nessun testo, nessun balloon.
