@@ -1,24 +1,47 @@
-GitHub: repository QFortuna/alfabetico, branch main. File da usare: scambio/per_chatgpt/k02_t1,0s_v1.png, scambio/per_chatgpt/k04_t4,2s_v2.png, scambio/per_chatgpt/k06_t8,6s_v3.png, scambio/per_chatgpt/k07_t11,0s_v4.png, scambio/per_chatgpt/persona_1.png, scambio/per_chatgpt/persona_2.png. Cartella di arrivo: scambio/da_chatgpt/2026-11-27_il_conto_2/hd/.
+GitHub: repository QFortuna/alfabetico, branch main. Nessun file da leggere oltre a questo. Cartella di arrivo: scambio/da_chatgpt/2026-11-27_proposte_officina/.
 
-INQUADRATURA: alta risoluzione dei ritagli di un Reel.
-I quattro file k*.png sono ritagli della pagina 10_il_conto_2.png: le parti che nel video vengono ingrandite. In alta risoluzione non devono essere sfocate.
+COMPITO: tre infografiche, una per pagina. Non sono fumetti del cast: niente file personaggio.*.webp.
+Situazione: Myroslav presenta al titolare di una piccola officina che vende auto usate tre idee di fumetti a 4 vignette per i loro social. Il titolare deve capire ogni idea in 10 secondi.
 
-Elenco
-- k02_t1,0s_v1.png: vignetta 1, l'officina, la supercar lucida con il cavo della diagnosi, il responsabile (persona_2.png) accanto al carrello del portatile guarda l'orologio. Il viso del responsabile è piccolo: è la parte più importante.
-- k04_t4,2s_v2.png: vignetta 2, la tecnica (persona_1.png) china sul motore con lo stetoscopio e il martello in mano; a destra il responsabile (persona_2.png) a braccia incrociate.
-- k06_t8,6s_v3.png: vignetta 3, il responsabile (persona_2.png) salta indietro spaventato con le mani in alto; il braccio della tecnica gli porge la fattura; il carrello con il portatile.
-- k07_t11,0s_v4.png: vignetta 4, dall'alto: il responsabile (persona_2.png) con la fattura guarda il dito della tecnica (persona_1.png) sul motorino.
+REGOLE COMUNI (valgono per tutte e tre le pagine)
+- Formato verticale 2:3, alta risoluzione, PNG.
+- Stile infografica pulita e moderna, piatta, con molto spazio bianco. Colori: blu-viola e giallo-arancio a contrasto, più bianco e grigio scuro. Niente foto.
+- Ordine della pagina dall'alto in basso: numero e titolo grande, sottotitolo, un esempio di fumetto in 4 vignette (griglia 2×2, disegno semplice e simpatico, stile fumetto a colori), box «VANTAGGIO», striscia in fondo.
+- Testo SOLO in italiano e SOLO quello scritto qui sotto tra virgolette, parola per parola, senza errori. Nessun altro testo, nessuna scritta inventata.
+- Persone generiche (meccanico in tuta blu, cliente); nessuna persona reale, nessun marchio di auto, nessun logo di social network: per i social usa icone generiche (telefono, cuore, freccia di condivisione).
+- Striscia in fondo uguale su tutte le pagine: icona telefono + «Instagram · Facebook · TikTok — 1 fumetto a settimana».
 
-Lavora con Python per misurare e salvare i file. Non stimare le misure a occhio.
+PAGINA 1 → file 01_auto_della_settimana.png
+Titolo: «1. L'AUTO DELLA SETTIMANA»
+Sottotitolo: «L'auto in vendita racconta la sua storia»
+Vignette:
+1) Un'auto usata nel piazzale, con occhi gentili sui fari. Nuvoletta: «Ho visto tre inverni.»
+2) Primo piano del cofano aperto, motore pulito. Nuvoletta dell'auto: «Il motore? Mai tradito nessuno.»
+3) Un cliente si avvicina curioso, la mano sul tetto dell'auto.
+4) Cartello accanto all'auto con tre righe: «KM» «ANNO» «PREZZO», e sotto: «Vieni a trovarmi!»
+Box VANTAGGIO: «Ogni auto in vendita diventa un post unico, diverso dai soliti annunci.»
 
-Per ogni file, uno alla volta:
-1. Misura larghezza e altezza del ritaglio.
-2. Crea la stessa immagine 4 volte più grande (larghezza × 4, altezza × 4), con più dettagli. È lo stesso disegno, non un'immagine nuova.
-Tieni identici: inquadratura, posizione e grandezza di ogni persona e oggetto, posa, gesto, sguardo, espressione, vestiti, luce, ombre, colori (solo giallo-arancio, blu-viola, nero e bianco), stile dell'inchiostro, sfondo. Non aggiungere e non togliere niente.
-Migliora: contorni netti al posto dei pixel sfocati; volti con lineamenti chiari; capelli ciocca per ciocca; pieghe e texture dei vestiti che ci sono già; mani con cinque dita ben disegnate; oggetti con bordi puliti.
-Viso: per il responsabile usa persona_2.png e per la tecnica persona_1.png, solo per i lineamenti del viso, i capelli e gli occhiali. Espressione, direzione dello sguardo e vestiti vengono dal ritaglio.
-Non indovinare: se una cosa nel ritaglio non è chiara, disegnala semplice, con la stessa forma. Niente oggetti, scritte o forme nuove. Nessun testo, nessun colore fuori dalla palette, nessuna resa fotografica.
-3. Controllo con Python: metti l'immagine nuova accanto al ritaglio, alla stessa altezza, e confrontale. Se inquadratura, posa, sguardo, vestiti, colori o luce sono cambiati, rifai l'immagine. Se le proporzioni non sono le stesse del ritaglio, non deformarla e non tagliarla: scrivilo.
-4. Salva in PNG con lo stesso nome del ritaglio più «_hd» (per esempio k02_t1,0s_v1_hd.png) nella cartella di arrivo, e fai push dopo ogni file.
+PAGINA 2 → file 02_meccanico_filosofo.png
+Titolo: «2. IL MECCANICO FILOSOFO»
+Sottotitolo: «Una battuta a settimana sulla vita in officina»
+Vignette:
+1) Cliente al bancone dell'officina. Nuvoletta: «Quanto costa?»
+2) Il meccanico si gratta il mento, pensieroso, chiave inglese in mano.
+3) Il meccanico, serio come un filosofo greco: «Dipende. Cos'è il costo?»
+4) Il cliente guarda il conto con gli occhi sgranati; il meccanico sorride.
+Box VANTAGGIO: «Simpatia e riconoscibilità. La gente condivide quello che la fa ridere.»
 
-Consegna in chat: una riga per file con le misure finali e l'esito del push.
+PAGINA 3 → file 03_il_sintomo.png
+Titolo: «3. IL SINTOMO»
+Sottotitolo: «Un consiglio pratico in 4 vignette»
+Vignette, ognuna con una piccola etichetta in alto:
+1) Etichetta «SINTOMO». Cruscotto con una spia arancione accesa.
+2) Etichetta «ERRORE». Il guidatore alza le spalle: «Tanto va ancora…»
+3) Etichetta «CONSEGUENZA». Auto ferma a bordo strada, cofano che fuma, guidatore disperato.
+4) Etichetta «CONSIGLIO». Il meccanico sorride col pollice alzato: «Passa da noi per un controllo.»
+Box VANTAGGIO: «Fiducia. Il cliente vede che sapete spiegare, non solo vendere.»
+Piccola nota sotto il box: «Temi di stagione: batteria e gomme d'inverno, aria condizionata d'estate.»
+
+CONTROLLO FINALE
+Prima di salvare, rileggi ogni scritta lettera per lettera e confrontala con questo file. Se c'è un errore, rifai la pagina.
+Salva le tre pagine in scambio/da_chatgpt/2026-11-27_proposte_officina/ con i nomi indicati, fai commit e push su main.
