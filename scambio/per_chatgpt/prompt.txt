@@ -1,23 +1,63 @@
-CORREZIONE — fumetto «Scelga lei», solo la vignetta 4
+GitHub: repository QFortuna/alfabetico, branch main. File da usare: scambio/per_chatgpt/scena_blender.py, scambio/per_chatgpt/scheletro.png, scambio/per_chatgpt/pianta_camere.png, scambio/per_chatgpt/persona_1.png, scambio/per_chatgpt/persona_2.png. Cartella di arrivo: scambio/da_chatgpt/2026-11-27_il_conto/.
 
-FILE (in questa cartella, scambio/per_chatgpt/)
-- vignetta4.avif: la vignetta da correggere (941×414 px).
-- errori_vignetta4.jpg: la stessa vignetta, con un riquadro rosso sull'errore.
-- vignetta1.avif: solo riferimento, per vedere dove sta la lampada nella stessa stanza.
+Fai un fumetto di una pagina partendo dai file in scambio/per_chatgpt/.
 
-ERRORE (riquadro rosso)
-La lampada da tavolo è attaccata alla spalla sinistra di Bruno, all'angolo in fondo della scrivania; la base non si vede e il palo sembra spuntare da dietro la scrivania.
+RIFERIMENTI
+Prima di tutto apri scambio/per_chatgpt/persona_1.png e scambio/per_chatgpt/persona_2.png. Sono due persone vere, fotografate in un'aula. Da ogni foto prendi volto, corpo, capelli, occhiali e vestiti: ognuno deve essere riconoscibile, identico in tutte le vignette, disegnato nello stile qui sotto (non fotografico). Dalle foto NON prendere la posa, la luce, l'aula e lo sfondo.
 
-Tieni identici: tutto il resto della vignetta 4 — Bruno, Ada, Ettore, porta, sedia, finestra, raccoglitori, foglio, penna, tazza, luce, inquadratura, stile del disegno.
-Cambia solo:
-1. La lampada sta in piedi sul piano della scrivania, nella metà in fondo, al centro del piano, staccata da Bruno, fra il foglio e la tazza; la base rotonda è ben visibile, appoggiata sul piano.
-2. Stessa lampada della vignetta 1: palo sottile, braccio snodato, testa a cupola abbassata verso il foglio, che fa il cerchio di luce bianca sul foglio.
-3. Dove prima c'era la lampada, accanto alla spalla di Bruno, si vede il fondo scuro della stanza.
+SCENA
+La forma della stanza, la posizione di ogni persona, mobile e oggetto, le pose, gli sguardi e le camere li prendi dal codice scambio/per_chatgpt/scena_blender.py: leggilo e usa le sue misure. Il codice ha più informazioni di un'immagine: per disegnare usa il codice, non l'immagine scheletro.png, che serve solo per il CONTROLLO. Luce, buio, atmosfera, materiali, persone e stile vengono al 100% dal testo.
+Legenda dei colori dello scheletro: manichino magenta = la tecnica (persona_1.png); manichino blu = il responsabile (persona_2.png); anelli celeste = gli occhiali del responsabile; grande blocco arancione con ruote nere = la supercar; cilindri grigi sotto le ruote = i rulli del banco prova; grande cilindro grigio davanti al muso = il ventilatore; montanti e barre nere = il telaio del vetro grande (il vetro non è disegnato: è trasparente); barre gialle in alto nella cella = le plafoniere; piano marrone = il banco di comando; rettangoli grigio scuro sul banco = due monitor e la tastiera; disco bianco con cassa nera e lancetta rossa = il contagiri; cilindro giallo chiaro su un'asta = la lampada da banco; blocco beige con maniglia = la cassetta degli attrezzi; bastoncino marrone con testa grigia = il martelletto da strumenti; rettangolo bianco = la fattura; due righe nere sul foglio = due righe scritte a mano; cilindro bianco = la tazza; rettangolo grigio sulla parete destra = il quadro elettrico; porta grigia con cerchio celeste = la porta d'acciaio con l'oblò.
+
+PIANTA DELLE CAMERE
+scambio/per_chatgpt/pianta_camere.png è la pianta delle camere. In alto la stanza vista dall'alto: ogni camera è un quadrato rosso con il numero della sua vignetta, e due linee rosse mostrano quello che vede. In basso la stessa stanza vista di lato, con l'altezza di ogni camera. La stanza è sempre la stessa: cambia solo il punto da cui guarda la camera. Usa la pianta per sapere, in ogni vignetta, dove sta la camera, quanto è alta e che cosa ha alle spalle ogni persona (vetro, porta, muro). Dalla pianta non copiare niente: niente quadrati, linee, numeri o scritte.
+
+STILE (si applica a tutta la pagina)
+Pagina verticale 9:16, divisa in 4 vignette uguali, una sotto l'altra, a tutta larghezza, nello stesso ordine e con le stesse inquadrature dello scheletro. Ogni vignetta è un fotogramma panoramico, come un film in Cinemascope. Tra le vignette una sottile linea bianca; nessun bordo ai lati, in alto e in basso.
+Ogni vignetta è un fotogramma di un film drammatico per adulti, disegnato a mano a inchiostro e colorato a tinte piene. Il mondo è ripreso serio, come in un dramma: persone vere, luoghi veri, gesti veri.
+
+Colore e contrasto
+Palette di due colori complementari, opposti sulla ruota dei colori: giallo-arancio caldo (circa #F5A21B) e blu-viola profondo (circa #3A2A8C), più il nero dell'inchiostro e il bianco della carta. Nessun altro colore: niente verde, niente rosso puro, niente grigi neutri.
+Il giallo-arancio è la luce: tutto quello che la luce colpisce. Il blu-viola è l'ombra: tutto quello che la luce non colpisce. Le ombre più profonde scendono nel nero pieno.
+Contrasto fortissimo, come nelle miniature di YouTube: colori saturi e pieni, mai spenti; il soggetto caldo si stacca netto dal fondo freddo. Il passaggio tra luce e ombra è breve e netto, con pochi toni intermedi, fatti con retini fini e tratteggio, mai sfumati.
+In ogni vignetta volto, capelli, vestiti e fondo hanno valori diversi: un volto giallo-arancio chiaro contro un fondo blu-viola scuro. I colori dei vestiti delle foto si traducono nella palette, ma il disegno dei vestiti resta quello delle foto.
+Le superfici lucide (carrozzeria, vetro, metallo, quadrante) hanno riflessi quasi bianchi; quelle opache (lana, maglia, intonaco) restano piene.
+
+Due modi di usare l'inchiostro
+1. Linea fine e precisa, sottile, sicura e continua, con poche variazioni di spessore: per volti, mani, capelli, vestiti e per tutto quello che è fermo.
+2. Pennello sporco: segni ruvidi e spezzati, schizzi, linee di velocità tirate a mano. Solo dove c'è un colpo o un movimento: il colpetto del martelletto, lo scatto della lancetta. Il pennello sporco non tocca mai volti e mani.
+
+Persone
+Anatomie curate e realistiche: proporzioni adulte, corpi con peso, posture naturali, mani disegnate con cura, ogni mano con un compito preciso.
+Volti stilizzati ma somiglianti alle foto: piani del viso netti, ombre sul viso fatte con grandi forme blu-viola e nere dai bordi precisi, occhi di dimensioni realistiche. Espressioni chiare, costruite con sopracciglia, angoli della bocca, rughe e sguardo.
+Capelli disegnati ciocca per ciocca con linee fini, con riflessi chiari dove arriva la luce.
+Vestiti con cuciture, bottoni, colletti e pieghe credibili; ogni tessuto ha la sua texture.
+Corpi colti a metà di un gesto; le persone guardano dentro la scena, verso l'altra persona o le cose.
+
+Inquadrature
+Inquadrature fortemente cinematografiche, con prospettive forti e profondità: in primo piano una forma scura, al centro la persona in luce, in fondo il punto più chiaro (la supercar nella cella).
+Il telaio del vetro fa da cornice.
+Tutto è nitido; il primo piano è più scuro e con meno dettagli.
+Lo stesso tratto in tutte le vignette. Ogni persona è identica in tutti i fotogrammi e resta sempre dallo stesso lato.
+
+PERSONAGGI
+- La tecnica (manichino magenta) è la donna di persona_1.png, chiamata a riparare il banco prova. Capelli chiari quasi bianchi a caschetto, viso sottile, sguardo calmo, come nella foto. Vestiti come nella foto: polo a righe larghe orizzontali chiare e scure, colletto bianco e bottoni sul davanti, pantaloni scuri, orologio al polso sinistro. Calma, precisa, mai di fretta.
+- Il responsabile (manichino blu) è l'uomo di persona_2.png, responsabile del reparto. Capelli grigi corti, occhiali rettangolari scuri, viso magro, come nella foto. Vestiti come nella foto: maglione grigio chiaro a girocollo con il motivo a zigzag sul petto, il colletto della camicia azzurra, orologio al polso sinistro. Impaziente all'inizio, incredulo alla fine.
+
+LUOGO
+Sala di controllo di un banco prova per supercar, in un'officina italiana di lusso, fine novembre, tardo pomeriggio: fuori è già buio. Pavimento in resina grigia segnato dalle ruote dei carrelli; pareti lavabili; banco di comando in laminato lungo il vetro, con il bordo scheggiato e un pezzo di nastro adesivo, un cavo arrotolato male.
+Le tre ancore, sempre uguali: il vetro grande con i montanti neri e, dietro, la cella con la supercar sui rulli e il grande ventilatore davanti al muso; il contagiri, uno strumento analogico rotondo e grande sul banco, quadrante chiaro, cassa nera, lancetta arancio vivo, con la lampada da banco sopra; la porta d'acciaio con l'oblò, nella parete a sinistra.
+Le luci: la cella è piena di luce giallo-arancio dalle plafoniere e la supercar brilla, il punto più chiaro di ogni vignetta; nella sala di controllo arriva solo questa luce dal vetro, più la piccola lampada sopra il contagiri. Il resto della sala resta blu-viola e nero.
+Una sola idea di luce: la supercar splende come una cosa preziosa; le persone, nella sala, prendono la sua luce solo sul bordo.
+
+VIGNETTE
+Vignetta 1: camera nell'angolo vicino alla porta, all'altezza degli occhi, larga. In primo piano a sinistra la tecnica di spalle, appena entrata, la cassetta degli attrezzi nella mano destra: una forma scura blu-viola con il bordo arancio. Al centro il responsabile, in piedi accanto al banco, girato verso di lei: alza il polso sinistro e guarda l'orologio, la bocca stretta. Accanto a lui, sul banco, il contagiri con la lancetta ferma sullo zero, in basso a sinistra. Dietro di lui il vetro e la supercar che brilla. Il responsabile ha la luce della cella sul bordo del viso e delle spalle.
+Vignetta 2: camera vicina, all'altezza del contagiri, da sinistra. A sinistra il quadrante grande e nitido; la lancetta si è appena alzata e punta in alto a destra, con un piccolo segno di scatto. La mano destra della tecnica tiene il martelletto e tocca il bordo della cassa, a metà del colpetto, con poche linee di colpo a pennello sporco. A destra la tecnica di tre quarti, la sinistra appoggiata al banco, lo sguardo fisso sul quadrante, il viso calmo. La lampada da banco fa una piccola macchia di luce sul quadrante e sulla mano. Dietro, oltre il vetro, la fiancata della supercar.
+Vignetta 3: camera bassa, davanti al responsabile, un po' dal basso. Il responsabile tiene la fattura con due mani davanti al petto e la legge: occhiali sul naso, sopracciglia alzate, bocca aperta. In primo piano a destra la spalla e la nuca della tecnica, scure, di spalle. Dietro di lui il vetro e la cella: la supercar arancio a destra, il ventilatore a sinistra. La luce della fattura chiara rimanda un riflesso caldo sul suo viso.
+Vignetta 4: camera al posto degli occhi del responsabile (soggettiva), alla sua altezza. In primo piano, grande e nitida, la fattura che la tecnica tiene tesa verso di lui con la mano destra: due righe scritte a mano a penna, non leggibili. Dietro il foglio, a destra, il viso della tecnica, serio e calmo, appena un sorriso. A sinistra sul banco il contagiri, con la lancetta ancora alta. In fondo il vetro e la supercar che brilla.
 
 CONTROLLO
-Confronta il risultato con errori_vignetta4.jpg: fuori dal riquadro rosso e dalla nuova posizione della lampada non cambia niente. Se cambia altro, rifai. Al massimo 3 giri.
+Quando la pagina è pronta, confrontala vignetta per vignetta con scambio/per_chatgpt/scheletro.png: chi sta dove e da che lato, chi guarda chi, dove stanno mobili e oggetti, da dove guarda la camera. Colori, luce piatta, pareti chiare e manichini dello scheletro sono segnaposto: non si confrontano. Se trovi differenze, correggile con un prompt per giro («Tieni identici:» / «Cambia solo:», al massimo 3 correzioni) e ricontrolla; al massimo 3 giri. In chat scrivi cosa hai corretto e cosa resta.
 
-CONSEGNA
-Con Python porta il risultato esattamente a 941×414 px.
-Salva in PNG in scambio/da_chatgpt/2026-11-26_scelga_lei/08_vignetta4.png, branch main, con git e curl.
-Scrivi in chat solo cosa hai corretto e se resta qualche errore.
+VINCOLI
+Nessun testo leggibile, nessun balloon, nessuna insegna, nessuna scritta su vestiti, auto o muri, nessun numero sulle vignette o sul quadrante, nessun watermark, nessun logo né marchio sulla supercar, nessun occhio enorme, nessuna proporzione caricaturale, nessuna resa fotografica, nessun effetto 3D, nessuna luce piatta o diffusa, nessun fondo grigio uniforme, nessun colore fuori dalla palette giallo-arancio, blu-viola, nero e bianco.
