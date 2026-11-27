@@ -169,16 +169,17 @@ def state(i, col):
         fiamme(col)
     else:
         # V4: lei accanto al vano motore, di fronte alla camera, china; con l'indice destro tocca il motorino; il martello appeso alla cintura
-        TO, TF = (1.55, -1.05, 0), (0, 1)
+        TO, TF = (1.65, -1.05, 0), (0, 1)
         P = dict(STAND); P.update(pelvis=(-.03, 0, .98), neck=(.18, 0, 1.45), head=(.24, 0, 1.6), sL=(.16, -.2, 1.4), sR=(.16, .2, 1.4),
-                                  GeR=(1.75, -.82, 1.12), GhR=(1.63, -.48, 1.0), GeL=(1.3, -.85, 1.1), GhL=(1.2, -.78, .92))
-        tecnica(TO, TF, P, col, gaze=Vector((.6, -1.9, 1.55)) - Vector((1.55, -.85, 1.55)))
-        box(.36, .26, .06, mat['dark'], 1.55, -1.07, .95, col=col)                       # cintura porta attrezzi
-        martello((1.72, -1.15, .92), (0, 0, -1), col)                                     # il martello appeso alla cintura
-        RO, RF = (.55, -2.0, 0), (.5, .85)
-        P = dict(STAND); P.update(GeL=G(RO, RF, .12, -.2, 1.1), GhL=G(RO, RF, .32, -.1, 1.2), GeR=G(RO, RF, .12, .2, 1.1), GhR=G(RO, RF, .32, .1, 1.2))
-        q = responsabile(RO, RF, P, col, gaze=Vector(G(RO, RF, .34, 0, 1.3)) - Vector(G(RO, RF, .04, 0, 1.62)))
-        p = (q['hL'] + q['hR']) / 2 + Vector((0, 0, .1)); fattura(p, col, rz=math.atan2(RF[1], RF[0]) - math.pi / 2, rx=.6)
+                                  GeR=(1.82, -.82, 1.12), GhR=(1.64, -.48, 1.0), GeL=(1.95, -.85, 1.1), GhL=(2.05, -.78, .92))
+        tecnica(TO, TF, P, col, gaze=Vector((1.05, -1.1, 1.6)) - Vector((1.65, -.85, 1.55)))
+        box(.36, .26, .06, mat['dark'], 1.65, -1.07, .95, col=col)                       # cintura porta attrezzi
+        martello((1.82, -1.15, .92), (0, 0, -1), col)                                     # il martello appeso alla cintura
+        RO, RF = (.95, -1.2, 0), (.35, 1)                                                # lui accanto a lei, sullo stesso lato del vano
+        P = dict(STAND); P.update(pelvis=(-.02, 0, .98), neck=(.12, 0, 1.47), head=(.17, 0, 1.63),
+                                  GeL=G(RO, RF, .1, -.25, 1.05), GhL=G(RO, RF, .28, -.12, 1.12), GeR=G(RO, RF, .1, .25, 1.05), GhR=G(RO, RF, .28, .12, 1.12))
+        q = responsabile(RO, RF, P, col, gaze=Vector((1.62, -.42, .98)) - Vector((1.1, -1.05, 1.6)))   # guarda il dito di lei sul motorino
+        p = (q['hL'] + q['hR']) / 2 + Vector((0, 0, .05)); fattura(p, col, rz=math.atan2(RF[1], RF[0]) - math.pi / 2, rx=1.1)
         for wy in (-.35, .35): sphere(.14, mat['cella'], (2.6, wy, .5), col)              # un filo di fumo: il motore va
 
 CAMS = [((-3.6, -2.9, 1.25), (1.2, .6, 1.1), 44),          # 1 dall'angolo sud-ovest, larga: il muso in primo piano, lui al portatile, l'orologio a muro, lei alla porta
