@@ -2,6 +2,9 @@ GitHub: repository QFortuna/alfabetico, branch main. File da usare: scambio/per_
 
 Ci sono TRE lavori, uno dopo l'altro. Tre immagini separate; push dopo ognuna.
 
+ALTA RISOLUZIONE (obbligatoria per tutti e tre i lavori)
+Ogni immagine si salva in alta risoluzione, con le misure esatte: 20_vignetta1.png 3764×1664, 21_vignetta2.png 3764×1660, 22_vignetta4.png 3764×1652. Prima del push misura con Python ogni file: se è più piccolo, o se l'immagine è stata ingrandita solo con un ridimensionamento (sfocata, senza dettagli nuovi), rifalla in HD vera, con contorni netti e dettagli. Nella risposta scrivi per ogni file la misura misurata.
+
 LAVORO 1 — VIGNETTA 1 (20_vignetta1.png)
 Disegna SOLO la vignetta 1. Parti da vignetta1_attuale.png: la posizione del responsabile, vicino all'auto, va bene e resta uguale.
 1. La testa del responsabile (persona_2.png) è ancora troppo grande per il corpo. Rimpiccioliscila di circa il 15%, senza cambiare il corpo: proporzioni adulte naturali, la testa sta circa 7,5–8 volte nell'altezza del corpo, il collo si vede, le spalle sono larghe più di due teste. Viso, capelli grigi, occhiali e sguardo sull'orologio restano come adesso, solo più piccoli.
