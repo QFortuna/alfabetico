@@ -168,21 +168,23 @@ def state(i, col):
         responsabile(RO, RF, P, col, gaze=Vector((2.6, 0, .6)) - Vector((.45, -2.1, 1.6)))     # mani in alto, guarda gli scarichi
         fiamme(col)
     else:
-        # V4: lui legge la fattura con due mani; lei, impassibile, con il manico del martello indica il punto preciso sul motore
-        RO, RF = (.8, -1.85, 0), (1, -.25)
+        # V4: lei accanto al vano motore, di fronte alla camera, china; con l'indice destro tocca il motorino; il martello appeso alla cintura
+        TO, TF = (1.55, -1.05, 0), (0, 1)
+        P = dict(STAND); P.update(pelvis=(-.03, 0, .98), neck=(.18, 0, 1.45), head=(.24, 0, 1.6), sL=(.16, -.2, 1.4), sR=(.16, .2, 1.4),
+                                  GeR=(1.75, -.82, 1.12), GhR=(1.63, -.48, 1.0), GeL=(1.3, -.85, 1.1), GhL=(1.2, -.78, .92))
+        tecnica(TO, TF, P, col, gaze=Vector((.6, -1.9, 1.55)) - Vector((1.55, -.85, 1.55)))
+        box(.36, .26, .06, mat['dark'], 1.55, -1.07, .95, col=col)                       # cintura porta attrezzi
+        martello((1.72, -1.15, .92), (0, 0, -1), col)                                     # il martello appeso alla cintura
+        RO, RF = (.55, -2.0, 0), (.5, .85)
         P = dict(STAND); P.update(GeL=G(RO, RF, .12, -.2, 1.1), GhL=G(RO, RF, .32, -.1, 1.2), GeR=G(RO, RF, .12, .2, 1.1), GhR=G(RO, RF, .32, .1, 1.2))
         q = responsabile(RO, RF, P, col, gaze=Vector(G(RO, RF, .34, 0, 1.3)) - Vector(G(RO, RF, .04, 0, 1.62)))
         p = (q['hL'] + q['hR']) / 2 + Vector((0, 0, .1)); fattura(p, col, rz=math.atan2(RF[1], RF[0]) - math.pi / 2, rx=.6)
-        TO, TF = (2.05, -1.4, 0), (-.8, -.3)
-        P = dict(STAND); P.update(GeR=(2.0, -1.05, 1.15), GhR=(1.78, -.75, 1.05))
-        tecnica(TO, TF, P, col, gaze=Vector((.8, -1.85, 1.6)) - Vector((2.03, -1.4, 1.52)))
-        martello((1.78, -.75, 1.05), (-.2, .9, -.1), col)                                 # il manico punta il motorino
         for wy in (-.35, .35): sphere(.14, mat['cella'], (2.6, wy, .5), col)              # un filo di fumo: il motore va
 
 CAMS = [((-3.6, -2.9, 1.25), (1.2, .6, 1.1), 44),          # 1 dall'angolo sud-ovest, larga: il muso in primo piano, lui al portatile, l'orologio a muro, lei alla porta
         ((1.0, 1.55, 1.5), (1.3, -1.05, 1.15), 40),       # 2 dall'altro lato dell'auto, sopra il vano motore: lei di fronte, china con lo stetoscopio; dietro di lei lui a braccia incrociate
         ((4.1, -2.7, .95), (1.2, -.6, .95), 46),            # 3 bassa da dietro l'auto: fiamme verso la camera, lui salta indietro, lei calma con la fattura
-        ((3.5, -2.45, 1.45), (1.3, -1.15, 1.15), 38)]        # 4 media a due: lui legge la fattura, girato verso la camera; lei di fronte a lui, con il manico del martello indica il motorino
+        ((-.1, 1.7, 2.3), (1.35, -1.15, .95), 44)]        # 4 dall alto, dal lato nord-ovest sopra il tetto: in primo piano il motore e il motorino; lei di fronte, china, il dito sul motorino; dietro lui legge la fattura
 def parete_sud():
     box(9.0, .1, 3.2, mat['wall'], 0, -3.2, 1.6)
 camd = bpy.data.cameras.new('cam'); camd.sensor_fit = 'VERTICAL'; camd.clip_start = .03
