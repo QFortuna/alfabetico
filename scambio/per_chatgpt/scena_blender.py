@@ -1,7 +1,7 @@
-# Scena 3D: «Il conto». Sala di controllo di un banco prova per supercar, tardo pomeriggio di novembre.
+# Scena 3D: «Il conto», versione 2 (la supercar non parte). Officina, tardo pomeriggio di novembre.
 # Persone vere dalla foto del corso: persona 1 (la tecnica, donna con la polo a righe), persona 2 (il responsabile, uomo con gli occhiali).
-# Base: claude/scheletro_blender_scelga_lei.py. Coordinate: x verso est, y da sud (sala) a nord (cella del banco prova), z su.
-# Il vetro sta a y = 0: a sud la sala di controllo, a nord la cella con la supercar sui rulli.
+# Base: claude/scheletro_blender_scelga_lei.py. Coordinate: x verso est, y verso nord, z su.
+# La supercar sta al centro, muso a ovest (x negativo), motore dietro (x positivo) con il cofano motore aperto.
 # Uso: python3 scena_blender.py -- cartella_di_uscita
 import bpy, math, sys
 from mathutils import Vector
@@ -86,135 +86,105 @@ def G(o, F, fwd, side, z):              # punto globale davanti (fwd), a destra 
     o, F = Vector(o), Vector((*F[:2], 0)).normalized(); S = F.cross(Vector((0, 0, 1)))
     return tuple(o + F * fwd + S * side + Vector((0, 0, z)))
 
-# ================= SALA DI CONTROLLO: 5,0 m × 3,2 m, a sud del vetro =================
-# Ancore: il vetro grande con la supercar dietro (parete nord); il contagiri rotondo sul banco (davanti al vetro, a est);
-# la porta d'acciaio con l'oblò (parete ovest).
-box(5.0, 3.2, .02, mat['floor'], 0, -1.6, -.01)                                     # pavimento in resina grigia
-box(.1, 3.2, 2.8, mat['wall'], 2.5, -1.6, 1.4)                                      # parete est: quadro elettrico
-box(.08, .6, .9, mat['post'], 2.44, -2.2, 1.5)
-# parete ovest con la porta d'acciaio (y da -2,5 a -1,6)
-box(.1, .7, 2.8, mat['wall'], -2.5, -2.85, 1.4)
-box(.1, 1.6, 2.8, mat['wall'], -2.5, -.8, 1.4)
-box(.1, .9, .7, mat['wall'], -2.5, -2.05, 2.45)
-box(.06, .9, 2.1, mat['post'], -2.5, -2.05, 1.05)                                   # porta chiusa
-cyl(.13, .07, mat['celeste'], -2.5, -2.05, 1.55, rot=(0, math.pi / 2, 0), v=24)     # oblò
-# parete del vetro (nord, y = 0): muretto, vetro grande, montanti, fascia sopra
-box(5.0, .15, .9, mat['post'], 0, 0, .45)
-box(4.8, .06, .05, mat['dark'], 0, 0, .92); box(4.8, .06, .05, mat['dark'], 0, 0, 2.44)   # telaio del vetro: il vetro non si disegna, così si vede la cella
-for x in (-2.45, -.8, .8, 2.45): box(.07, .08, 1.6, mat['dark'], x, 0, 1.68)
-box(5.0, .15, .35, mat['wall'], 0, 0, 2.62)
-# banco di comando lungo il vetro: piano marrone, fronte grigio
-box(4.6, .75, .05, mat['marrone'], 0, -.45, .8)
-box(4.6, .05, .78, mat['post'], 0, -.8, .39)
-box(.42, .05, .26, mat['dark'], -1.45, -.2, 1.0, rx=math.radians(-12))              # due monitor del banco
-box(.42, .05, .26, mat['dark'], -.9, -.2, 1.0, rx=math.radians(-12))
-box(.45, .16, .02, mat['dark'], -1.15, -.55, .84)                                    # tastiera
-# il contagiri: strumento rotondo grande su un supporto, quadrante verso sud (verso chi sta al banco)
-GX, GY, GZ = .6, -.32, 1.2
-box(.3, .12, .3, mat['post'], GX, GY + .04, .97)                                     # supporto
-cyl(.2, .06, mat['dark'], GX, GY + .02, GZ, rot=(math.pi / 2, 0, 0), v=40)           # cassa nera
-cyl(.18, .02, mat['white'], GX, GY - .02, GZ, rot=(math.pi / 2, 0, 0), v=40)         # quadrante bianco
-def lancetta(alzata, col):               # lancetta rossa: a zero punta in basso a sinistra; alzata punta in alto a destra
-    a = math.radians(40 if alzata else 225)
-    limb((GX, GY - .04, GZ), (GX + .15 * math.cos(a), GY - .04, GZ + .15 * math.sin(a)), .008, mat['rosso'], col=col, cap=False)
-    cyl(.018, .02, mat['rosso'], GX, GY - .045, GZ, col=col, rot=(math.pi / 2, 0, 0), v=16)
-# lampada da banco sopra il contagiri
-cyl(.07, .03, mat['post'], 1.1, -.3, .84); limb((1.1, -.3, .85), (1.0, -.35, 1.45), .012, mat['post'], cap=False)
-cyl(.07, .1, mat['luce'], .85, -.4, 1.42, rot=(math.radians(50), math.radians(-40), 0), v=20)
-# tazza e cassetta del responsabile
-cyl(.04, .09, mat['white'], -.4, -.55, .87)
 
-# ================= CELLA DEL BANCO PROVA, a nord del vetro =================
-box(6.0, 6.0, .02, mat['cella'], 0, 3.0, -.01)
-box(6.0, .1, 3.2, mat['wall'], 0, 6.0, 1.6)                                          # parete di fondo
-box(.1, 6.0, 3.2, mat['wall'], -3.0, 3.0, 1.6); box(.1, 6.0, 3.2, mat['wall'], 3.0, 3.0, 1.6)
-# la supercar sui rulli, muso verso ovest (verso il ventilatore)
-CAR = (0, 2.6)
-box(4.5, 1.95, .55, mat['arancio'], CAR[0], CAR[1], .55)                              # scocca bassa
-box(1.9, 1.6, .38, mat['arancio'], CAR[0] + .2, CAR[1], 1.0)                          # abitacolo
-box(1.7, 1.5, .3, mat['celeste'], CAR[0] + .15, CAR[1], 1.02)                         # vetri
-box(.25, 1.9, .06, mat['dark'], CAR[0] + 2.2, CAR[1], 1.05)                           # alettone
-for sx in (-1, 1): box(.05, .05, .25, mat['dark'], CAR[0] + 2.2, CAR[1] + sx * .7, .92)
+# ================= OFFICINA: 9 m × 6,4 m =================
+# Ancore: la supercar al centro con il cofano motore aperto (dietro, a est); il carrello della diagnosi con il portatile e il cavo
+# fino all'auto; l'orologio grande sulla parete nord, sopra il banco da lavoro. La porta è sulla parete nord, a ovest.
+box(9.0, 6.4, .02, mat['floor'], 0, 0, -.01)                                         # pavimento in resina, segni di gomme
+box(9.0, .1, 3.2, mat['wall'], 0, 3.2, 1.6)                                          # parete nord
+box(.1, 6.4, 3.2, mat['wall'], 4.5, 0, 1.6); box(.1, 6.4, 3.2, mat['wall'], -4.5, 0, 1.6)
+box(1.0, .06, 2.1, mat['post'], -.4, 3.14, 1.05)                                     # porta d'acciaio
+cyl(.12, .07, mat['celeste'], -.4, 3.12, 1.55, rot=(math.pi / 2, 0, 0), v=24)       # oblò
+box(3.0, .7, .05, mat['marrone'], 1.6, 2.8, .9)                                       # banco da lavoro
+for x in (.2, 3.0): box(.05, .6, .88, mat['post'], x, 2.8, .44)
+for k, x in enumerate((.6, 1.1, 1.7, 2.3)): box(.3, .21, .01, mat['white'], x, 2.7 - .05 * (k % 2), .935, rz=.3 * k)   # manuali e fogli aperti
+for x in (1.4, 2.6, 2.75): cyl(.04, .09, mat['white'], x, 2.95, .97)                 # tazzine di caffè vuote
+cyl(.38, .05, mat['white'], 1.6, 3.12, 2.25, rot=(math.pi / 2, 0, 0), v=40)           # orologio grande
+cyl(.4, .04, mat['dark'], 1.6, 3.15, 2.25, rot=(math.pi / 2, 0, 0), v=40)
+limb((1.6, 3.08, 2.25), (1.6, 3.08, 2.5), .012, mat['dark'], cap=False)              # lancette
+limb((1.6, 3.08, 2.25), (1.78, 3.08, 2.18), .015, mat['dark'], cap=False)
+for x in (-1.5, 0, 1.5): box(1.2, .25, .06, mat['luce'], x, 0, 3.15)                 # plafoniere
+# --- la supercar: muso a ovest, motore dietro con il cofano alzato
+box(4.5, 1.95, .5, mat['arancio'], 0, 0, .55)                                          # scocca
+box(1.8, 1.6, .4, mat['arancio'], -.3, 0, 1.0); box(1.6, 1.5, .32, mat['celeste'], -.35, 0, 1.02)   # abitacolo e vetri
+box(1.3, 1.5, .25, mat['dark'], 1.35, 0, .9)                                           # vano motore aperto (nero)
+box(.45, .9, .3, mat['post'], 1.2, 0, 1.0)                                             # il motore
+cyl(.07, .25, mat['beige'], 1.62, -.42, .98, rot=(0, math.pi / 2, 0), v=16)            # il motorino d'avviamento (il punto giusto)
+box(1.25, 1.5, .04, mat['arancio'], 2.0, 0, 1.55, rx=0, rz=0).rotation_euler = (0, math.radians(-70), 0)   # cofano motore alzato
 for wx in (-1.45, 1.4):
-    for wy in (-.95, .95):
-        cyl(.36, .3, mat['dark'], CAR[0] + wx, CAR[1] + wy, .36, rot=(math.pi / 2, 0, 0))
-        cyl(.18, .32, mat['post'], CAR[0] + wx - .15, CAR[1] + wy, .12, rot=(math.pi / 2, 0, 0), v=16)   # rulli
-        cyl(.18, .32, mat['post'], CAR[0] + wx + .15, CAR[1] + wy, .12, rot=(math.pi / 2, 0, 0), v=16)
-cyl(.75, .4, mat['post'], -2.7, CAR[1], .85, rot=(0, math.pi / 2, 0), v=32)           # ventilatore davanti al muso
-for x in (-1.5, 0, 1.5): box(.9, .25, .06, mat['luce'], x, 2.6, 3.1)                  # plafoniere della cella
+    for wy in (-.95, .95): cyl(.36, .3, mat['dark'], wx, wy, .36, rot=(math.pi / 2, 0, 0))
+for wy in (-.35, .35): cyl(.06, .2, mat['post'], 2.32, wy, .42, rot=(0, math.pi / 2, 0), v=16)   # scarichi, verso est
+# --- carrello della diagnosi con portatile, cavo fino all'auto
+box(.6, .45, .05, mat['post'], .2, -1.9, .85); box(.05, .4, .85, mat['post'], .2, -1.9, .42)
+box(.36, .25, .02, mat['dark'], .2, -1.9, .89); box(.36, .02, .24, mat['dark'], .2, -1.79, 1.02, rx=math.radians(-15))   # portatile
+limb((.35, -1.75, .87), (.6, -1.0, .3), .012, mat['dark'], cap=False); limb((.6, -1.0, .3), (.9, -.98, .55), .012, mat['dark'], cap=False)
 
-ETICHETTE = [('VETRO', (-1.9, .25)), ('SUPERCAR', (0, 3.9)), ('CONTAGIRI', (1.15, -.15)), ('PORTA', (-2.05, -1.75)),
-             ('BANCO', (-.2, -.9)), ('VENTILATORE', (-2.4, 3.6)), ('TECNICA', (-1.55, -2.45)), ('RESPONSABILE', (-1.25, -.95))]
+ETICHETTE = [('SUPERCAR', (-1.4, .0)), ('MOTORE', (1.2, .35)), ('PORTA', (-.4, 2.75)), ('BANCO', (1.6, 2.45)), ('OROLOGIO', (1.6, 3.0)),
+             ('PORTATILE', (-.4, -2.05)), ('SCARICHI', (2.9, .7)), ('TECNICA', (-.4, 1.75)), ('RESPONSABILE', (1.2, -2.45))]
 
-def foglio_mani(q, F, col, tilt=.6):     # la fattura tenuta con due mani davanti al petto, inclinata verso chi legge
-    p = (q['hL'] + q['hR']) / 2 + Vector((0, 0, .1)); a = math.atan2(F[1], F[0])
-    o = box(.21, .004, .297, mat['white'], *p, rz=a - math.pi / 2, rx=tilt, col=col); return o
-def martelletto(h, verso, col):          # martelletto da strumenti: manico marrone, testa grigio scuro
-    h, v = Vector(h), Vector(verso).normalized()
-    limb(h - v * .06, h + v * .16, .009, mat['marrone'], col=col, cap=False)
-    limb(h + v * .16 + Vector((0, 0, -.035)), h + v * .16 + Vector((0, 0, .035)), .016, mat['post'], col=col, cap=False)
-def cassetta(p, col):                    # cassetta degli attrezzi (beige) con maniglia
+def martello(h, verso, col):             # martello da meccanico: manico marrone, testa grigio scuro
+    h, v = Vector(h), Vector(verso).normalized(); s = v.cross(Vector((0, 0, 1))).normalized()
+    limb(h - v * .05, h + v * .28, .014, mat['marrone'], col=col, cap=False)
+    limb(h + v * .28 - s * .06, h + v * .28 + s * .06, .028, mat['post'], col=col, cap=False)
+def cassetta(p, col):
     box(.45, .2, .2, mat['beige'], p[0], p[1], p[2], col=col); box(.3, .03, .03, mat['dark'], p[0], p[1], p[2] + .13, col=col)
+def fattura(p, col, rz=0., rx=0.): return box(.21, .004, .297, mat['white'], *p, rz=rz, rx=rx, col=col)
+def fiamme(col):                         # fiamme e fumo dagli scarichi (giallo chiaro e grigio)
+    for wy in (-.35, .35):
+        for k, (dx, r) in enumerate(((.25, .1), (.5, .16), (.8, .22))): sphere(r, mat['luce'] if k < 2 else mat['cella'], (2.42 + dx, wy, .45 + .04 * k), col)
 
 def state(i, col):
     if i == 0:
-        # V1: lui al banco, accanto al contagiri spento, guarda l'orologio al polso sinistro; lei appena entrata, con la cassetta
-        RO, RF = (-.6, -.95, 0), (-.8, -.6)
+        # V1: lui accanto al portatile guarda l'orologio al polso; dietro l'orologio a muro; lei entra dalla porta con la cassetta
+        RO, RF = (.9, -1.75, 0), (-1, .6)
         P = dict(STAND); P.update(GeL=G(RO, RF, .12, -.22, 1.12), GhL=G(RO, RF, .3, -.02, 1.22))
-        q = responsabile(RO, RF, P, col, gaze=Vector(G(RO, RF, .3, -.02, 1.22)) - Vector(G(RO, RF, .04, 0, 1.62)))
-        box(.04, .05, .03, mat['white'], *G(RO, RF, .3, -.04, 1.25), col=col)               # orologio al polso
-        TO, TF = (-1.9, -2.05, 0), (1, .75)
+        responsabile(RO, RF, P, col, gaze=Vector(G(RO, RF, .3, -.02, 1.22)) - Vector(G(RO, RF, .04, 0, 1.62)))
+        TO, TF = (-.4, 2.45, 0), (.4, -1)
         P = dict(STAND); P.update(GeR=G(TO, TF, 0, .26, 1.15), GhR=G(TO, TF, .02, .27, .86))
-        tecnica(TO, TF, P, col, gaze=Vector((-.6, -.95, 1.6)) - Vector(G(TO, TF, .02, 0, 1.52)))
+        tecnica(TO, TF, P, col, gaze=Vector((.9, -1.75, 1.6)) - Vector(G(TO, TF, .02, 0, 1.52)))
         cassetta(G(TO, TF, .02, .27, .7), col)
-        lancetta(False, col)
     elif i == 1:
-        # V2: lei davanti al contagiri, la destra col martelletto sul bordo della cassa, la sinistra sul banco; lui dietro guarda
-        TO, TF = (.9, -.85, 0), (-.4, 1)
-        P = dict(STAND); P.update(GeR=(1.12, -.62, 1.12), GhR=(.82, -.45, 1.25), GeL=(.72, -.9, 1.05), GhL=(.62, -.62, .84))
-        tecnica(TO, TF, P, col, gaze=Vector((GX, GY, GZ)) - Vector((.88, -.83, 1.52)))
-        martelletto((.84, -.46, 1.24), (-.25, .2, 0), col)
-        RO, RF = (-.35, -1.35, 0), (.8, .75)
-        P = dict(STAND); P.update(GeL=G(RO, RF, .15, -.2, 1.08), GhL=G(RO, RF, .28, .08, 1.18),
-                                  GeR=G(RO, RF, .15, .2, 1.08), GhR=G(RO, RF, .28, -.08, 1.15))   # braccia incrociate
-        responsabile(RO, RF, P, col, gaze=Vector((GX, GY, GZ)) - Vector(G(RO, RF, .04, 0, 1.62)))
-        cassetta((1.6, -.5, .93), col)
-        lancetta(True, col)                                                                  # tic: la lancetta sale
+        # V2: lei china sul vano motore con lo stetoscopio sul motore; il martello nella destra, abbassato; lui dietro, braccia incrociate
+        TO, TF = (1.25, -1.2, 0), (0, 1)
+        P = dict(STAND); P.update(pelvis=(-.05, 0, .98), neck=(.32, 0, 1.4), head=(.42, 0, 1.52),
+                                  sL=(.3, -.2, 1.36), sR=(.3, .2, 1.36), GeL=(1.08, -.75, 1.12), GhL=(1.1, -.45, 1.05), GeR=(1.5, -1.0, .95), GhR=(1.55, -1.05, .72))
+        q = tecnica(TO, TF, P, col, gaze=Vector((1.2, -.2, 1.0)) - Vector((1.25, -.78, 1.38)))
+        for s in (-1, 1): limb(q['head'] + Vector((s * .1, 0, 0)), (1.18, -.6, 1.15), .007, mat['dark'], col=col, cap=False)   # stetoscopio
+        limb((1.18, -.6, 1.15), (1.15, -.38, 1.08), .007, mat['dark'], col=col, cap=False); cyl(.03, .02, mat['white'], 1.15, -.38, 1.08, col=col)
+        martello((1.55, -1.05, .72), (0, 0, -1), col)
+        RO, RF = (-.2, -1.9, 0), (.8, .5)
+        P = dict(STAND); P.update(GeL=G(RO, RF, .15, -.2, 1.08), GhL=G(RO, RF, .28, .08, 1.18), GeR=G(RO, RF, .15, .2, 1.08), GhR=G(RO, RF, .28, -.08, 1.15))
+        responsabile(RO, RF, P, col, gaze=Vector((1.25, -1.1, 1.3)) - Vector(G(RO, RF, .04, 0, 1.62)))
     elif i == 2:
-        # V3: lui legge la fattura con due mani; lei, in primo piano a destra, rimette il martelletto nella cassetta
-        RO, RF = (-.6, -1.3, 0), (.3, -1)
-        P = dict(STAND); P.update(GeL=G(RO, RF, .12, -.2, 1.1), GhL=G(RO, RF, .32, -.1, 1.2),
-                                  GeR=G(RO, RF, .12, .2, 1.1), GhR=G(RO, RF, .32, .1, 1.2))
-        q = responsabile(RO, RF, P, col, gaze=Vector(G(RO, RF, .34, 0, 1.3)) - Vector(G(RO, RF, .04, 0, 1.62)))
-        foglio_mani(q, RF, col)
-        TO, TF = (.05, -2.05, 0), (-.85, .8)
-        P = dict(STAND); P.update(GeR=G(TO, TF, .15, .22, 1.0), GhR=G(TO, TF, .35, .3, .95))
-        tecnica(TO, TF, P, col, gaze=Vector(G(RO, RF, .04, 0, 1.6)) - Vector(G(TO, TF, .02, 0, 1.52)))
-        cassetta((1.6, -.5, .93), col)
-        lancetta(True, col)
+        # V3: un solo colpo sul motorino: il motore ruggisce, fiamme dagli scarichi; lui salta indietro; lei calma porge la fattura
+        TO, TF = (1.95, -1.2, 0), (-1, -.55)
+        P = dict(STAND); P.update(GeR=G(TO, TF, 0, .25, 1.12), GhR=G(TO, TF, .05, .27, .85), GeL=G(TO, TF, .25, -.2, 1.15), GhL=(1.45, -1.5, 1.25))
+        tecnica(TO, TF, P, col, gaze=Vector((.6, -1.9, 1.55)) - Vector((1.93, -1.2, 1.52)))
+        martello(G(TO, TF, .05, .27, .85), (0, 0, -1), col)
+        fattura((1.4, -1.48, 1.3), col, rz=math.radians(40))
+        RO, RF = (.6, -2.0, 0), (.9, .6)
+        P = dict(STAND); P.update(pelvis=(-.12, 0, .95), neck=(-.25, 0, 1.45), head=(-.27, 0, 1.63),
+                                  GeL=G(RO, RF, -.1, -.35, 1.5), GhL=G(RO, RF, .05, -.4, 1.8), GeR=G(RO, RF, -.1, .35, 1.5), GhR=G(RO, RF, .05, .4, 1.8))
+        responsabile(RO, RF, P, col, gaze=Vector((2.6, 0, .6)) - Vector((.45, -2.1, 1.6)))     # mani in alto, guarda gli scarichi
+        fiamme(col)
     else:
-        # V4: lei gli restituisce il foglio, braccio teso, il foglio dritto verso di lui; lui lo guarda. Due righe scritte a mano.
-        TO, TF = (.4, -1.3, 0), (-1, .05)
-        P = dict(STAND); P.update(GeR=G(TO, TF, .25, .2, 1.28), GhR=(-.02, -1.27, 1.38))
-        tecnica(TO, TF, P, col, gaze=Vector((-.75, -1.3, 1.6)) - Vector((.38, -1.3, 1.52)))
-        box(.004, .21, .297, mat['white'], -.08, -1.25, 1.42, col=col)                          # il foglio, verso ovest (verso lui)
-        for k, z in enumerate((1.47, 1.41)):
-            box(.004, .15 - k * .02, .012, mat['dark'], -.084, -1.25, z, col=col)               # le due righe a mano
-        RO, RF = (-.8, -1.35, 0), (1, 0)
-        P = dict(STAND)
-        responsabile(RO, RF, P, col, gaze=Vector((-.08, -1.25, 1.42)) - Vector((-.78, -1.35, 1.62)))
-        cassetta((1.6, -.5, .93), col)
-        lancetta(True, col)
+        # V4: lui legge la fattura con due mani; lei, impassibile, con il manico del martello indica il punto preciso sul motore
+        RO, RF = (.8, -1.85, 0), (1, -.25)
+        P = dict(STAND); P.update(GeL=G(RO, RF, .12, -.2, 1.1), GhL=G(RO, RF, .32, -.1, 1.2), GeR=G(RO, RF, .12, .2, 1.1), GhR=G(RO, RF, .32, .1, 1.2))
+        q = responsabile(RO, RF, P, col, gaze=Vector(G(RO, RF, .34, 0, 1.3)) - Vector(G(RO, RF, .04, 0, 1.62)))
+        p = (q['hL'] + q['hR']) / 2 + Vector((0, 0, .1)); fattura(p, col, rz=math.atan2(RF[1], RF[0]) - math.pi / 2, rx=.6)
+        TO, TF = (2.05, -1.4, 0), (-.8, -.3)
+        P = dict(STAND); P.update(GeR=(2.0, -1.05, 1.15), GhR=(1.78, -.75, 1.05))
+        tecnica(TO, TF, P, col, gaze=Vector((.8, -1.85, 1.6)) - Vector((2.03, -1.4, 1.52)))
+        martello((1.78, -.75, 1.05), (-.2, .9, -.1), col)                                 # il manico punta il motorino
+        for wy in (-.35, .35): sphere(.14, mat['cella'], (2.6, wy, .5), col)              # un filo di fumo: il motore va
 
-# --- camere: posizione, punto guardato, angolo verticale in gradi
-CAMS = [((-2.2, -2.9, 1.6), (.6, -.1, 1.15), 42),     # 1 dall'angolo sud-ovest: lei di spalle in primo piano a sinistra, lui al banco accanto al contagiri, dietro il vetro la supercar
-        ((-.05, -1.05, 1.32), (.72, -.35, 1.26), 36),         # 2 da sud-ovest, all'altezza del contagiri: il quadrante grande a sinistra, il martelletto sul bordo, lei a destra di tre quarti; in fondo la supercar
-        ((-.3, -2.75, 1.2), (-.55, -1.2, 1.45), 36),         # 3 dal basso, davanti a lui: legge la fattura; a destra la spalla di lei; dietro di lui il vetro e la supercar
-        ((-.72, -1.78, 1.5), (.15, -1.12, 1.42), 38)]     # 4 sopra la spalla destra di lui: il foglio grande in primo piano, dietro il viso di lei; in alto a sinistra il contagiri con la lancetta su
-# parete sud: si costruisce solo per i render delle vignette (nella sezione della pianta coprirebbe tutto)
+CAMS = [((-3.6, -2.9, 1.25), (1.2, .6, 1.1), 44),          # 1 dall'angolo sud-ovest, larga: il muso in primo piano, lui al portatile, l'orologio a muro, lei alla porta
+        ((1.0, 1.55, 1.5), (1.3, -1.05, 1.15), 40),       # 2 dall'altro lato dell'auto, sopra il vano motore: lei di fronte, china con lo stetoscopio; dietro di lei lui a braccia incrociate
+        ((4.1, -2.7, .95), (1.2, -.6, .95), 46),            # 3 bassa da dietro l'auto: fiamme verso la camera, lui salta indietro, lei calma con la fattura
+        ((3.5, -2.45, 1.45), (1.3, -1.15, 1.15), 38)]        # 4 media a due: lui legge la fattura, girato verso la camera; lei di fronte a lui, con il manico del martello indica il motorino
 def parete_sud():
-    box(5.0, .1, 2.8, mat['wall'], 0, -3.2, 1.4)
-    box(1.2, .05, .8, mat['beige'], 1.2, -3.15, 1.5)                                       # bacheca con i fogli di prova
+    box(9.0, .1, 3.2, mat['wall'], 0, -3.2, 1.6)
 camd = bpy.data.cameras.new('cam'); camd.sensor_fit = 'VERTICAL'; camd.clip_start = .03
 parete_sud()
 cam = bpy.data.objects.new('cam', camd); sc.collection.objects.link(cam); sc.camera = cam
@@ -224,10 +194,8 @@ for i, (p, t, f) in enumerate(CAMS):
     cam.location = p; cam.rotation_mode = 'QUATERNION'; cam.rotation_quaternion = (Vector(t) - Vector(p)).to_track_quat('-Z', 'Y')
     camd.angle = math.radians(f); sc.render.filepath = f'{OUT}/v{i + 1}.png'; bpy.ops.render.render(write_still=True)
     for o in col: bpy.data.objects.remove(o, do_unlink=True)
-
-# --- pagina 9:16 (1080×1920): 4 vignette una sotto l'altra, linea bianca di 4 px
 from PIL import Image
 page = Image.new('RGB', (1080, 1920), 'white')
 for i in range(4): page.paste(Image.open(f'{OUT}/v{i + 1}.png').convert('RGB'), (0, i * 481))
-page.save(f'{OUT}/scheletro.png'); page.save(f'{OUT}/scheletro_il_conto.webp', 'WEBP', quality=90)
+page.save(f'{OUT}/scheletro.png'); page.save(f'{OUT}/scheletro_il_conto_2.webp', 'WEBP', quality=90)
 print('fatto')
