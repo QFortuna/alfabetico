@@ -1,5 +1,5 @@
-GitHub: repository QFortuna/alfabetico, branch main. File da usare: scambio/per_chatgpt/il_conto_2_errori.png (mappa). Cartella di arrivo: scambio/da_chatgpt/2026-11-27_il_conto_2/ (salva come 08_il_conto_2.png).
+GitHub: repository QFortuna/alfabetico, branch main. Cartella di arrivo: scambio/da_chatgpt/2026-11-27_il_conto_2/ (salva come 09_il_conto_2.png).
 
-Correggi l'ultima pagina, 07_il_conto_2.png, seguendo la mappa il_conto_2_errori.png. La mappa serve solo a vedere dove: non copiare riquadri, numeri o linee.
-1. Dentro il riquadro 1 (prima vignetta): il cofano motore aperto della supercar è troppo grande. Disegnalo più piccolo e proporzionato all'auto: un cofano posteriore stretto e corto, alzato a circa 45 gradi sopra il vano motore dietro l'abitacolo, che non supera di molto il tetto dell'auto. Dietro, dove prima c'era il cofano, si vede la parete dell'officina con le plafoniere.
-Tieni identici: tutto il resto della pagina, le vignette 2, 3 e 4, le persone, l'auto (salvo il cofano), la luce, i colori e le inquadrature.
+Parti da 07_il_conto_2.png (non da 08). Cambia solo la vignetta 1.
+1. Vignetta 1: la supercar ha il cofano motore CHIUSO: nessun cofano alzato, nessuno sportello aperto. L'auto è intera, bassa e lucida, con la carrozzeria pulita e liscia, con riflessi netti, senza macchie disordinate. Il finestrino del lato del guidatore è abbassato e da lì esce il cavo nero della diagnosi, che va fino al portatile sul carrello (sullo schermo solo la grande croce). Dietro l'auto, dove prima c'era il cofano, si vedono la parete dell'officina e le plafoniere.
+Tieni identici: tutto il resto della vignetta 1 (il responsabile che guarda l'orologio, la tecnica alla porta con la cassetta, l'orologio a muro, il banco, la luce, i colori, l'inquadratura) e le vignette 2, 3 e 4 come in 07.
