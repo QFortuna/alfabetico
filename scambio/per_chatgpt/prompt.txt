@@ -1,21 +1,17 @@
-GitHub: repository QFortuna/alfabetico, branch main. File da usare: scambio/per_chatgpt/vignetta1_attuale.png (= 17_vignetta1.png, 3764×1664), scambio/per_chatgpt/persona_2.png, scambio/per_chatgpt/vignetta2_attuale.png (= 19_vignetta2.png, 3764×1660), scambio/per_chatgpt/vignetta4_attuale.png (= 16_vignetta4.png, 3764×1652), scambio/per_chatgpt/persona_1.png. Cartella di arrivo: scambio/da_chatgpt/2026-11-27_il_conto_2/ (salva come 20_vignetta1.png, 21_vignetta2.png e 22_vignetta4.png).
+GitHub: repository QFortuna/alfabetico, branch main. File da usare in scambio/per_chatgpt/: v1_attuale.png (3764×1664), v2_attuale.png (3764×1660), v3_attuale.png (3764×1652), v4_attuale.png (3764×1652), persona_1.png (la tecnica), persona_2.png (il responsabile). Cartella di arrivo: scambio/da_chatgpt/2026-11-27_il_conto_2/ (salva come 23_vignetta1.png, 24_vignetta2.png, 25_vignetta3.png, 26_vignetta4.png).
 
-Ci sono TRE lavori, uno dopo l'altro. Tre immagini separate; push dopo ognuna.
+Ci sono QUATTRO lavori, uno dopo l'altro. Quattro immagini separate, ognuna una vignetta sola; push dopo ognuna.
 
-ALTA RISOLUZIONE (obbligatoria per tutti e tre i lavori)
-Ogni immagine si salva in alta risoluzione, con le misure esatte: 20_vignetta1.png 3764×1664, 21_vignetta2.png 3764×1660, 22_vignetta4.png 3764×1652. Prima del push misura con Python ogni file: se è più piccolo, o se l'immagine è stata ingrandita solo con un ridimensionamento (sfocata, senza dettagli nuovi), rifalla in HD vera, con contorni netti e dettagli. Nella risposta scrivi per ogni file la misura misurata.
+ALTA RISOLUZIONE VERA (obbligatoria)
+Ogni immagine ha le stesse misure del suo file di partenza. Deve essere nitida in ogni zona, anche nei bordi e nelle figure piccole: contorni netti, volti chiari, mani con cinque dita, pieghe dei vestiti. Non ingrandire un'immagine piccola: un file sfocato o «stirato» non va bene. Prima del push misura con Python la misura e la nitidezza (media del laplaciano su tutta l'immagine e sulla metà sinistra): la metà sinistra deve essere nitida quanto la destra. Nella risposta scrivi misura e nitidezza di ogni file.
 
-LAVORO 1 — VIGNETTA 1 (20_vignetta1.png)
-Disegna SOLO la vignetta 1. Parti da vignetta1_attuale.png: la posizione del responsabile, vicino all'auto, va bene e resta uguale.
-1. La testa del responsabile (persona_2.png) è ancora troppo grande per il corpo. Rimpiccioliscila di circa il 15%, senza cambiare il corpo: proporzioni adulte naturali, la testa sta circa 7,5–8 volte nell'altezza del corpo, il collo si vede, le spalle sono larghe più di due teste. Viso, capelli grigi, occhiali e sguardo sull'orologio restano come adesso, solo più piccoli.
-   Il responsabile sta parlando («Due ore che aspettiamo»): la bocca è un po' aperta, a metà di una parola, con le labbra separate che si vedono bene anche in piccolo.
-Tieni identici: tutto il resto della vignetta (corpo, posa, vestiti e posizione del responsabile, carrello, cavo, auto, la tecnica alla porta con i guanti, orologio a muro, banco, luce, colori, stile). Stessa misura, 3764×1664.
-2. Controllo con Python: misura l'immagine e confrontala con vignetta1_attuale.png: devono cambiare solo la testa e la bocca del responsabile. Se la misura non è 3764×1664, non deformarla e non tagliarla: scrivilo.
-Nessun testo, nessun balloon.
+LAVORO 1 — VIGNETTA 1 (23_vignetta1.png)
+Parti da v1_attuale.png. La testa del responsabile ora è troppo piccola. Ingrandiscila di circa il 10%: una testa adulta normale, proporzionata al corpo, né grande né piccola. Bocca un po' aperta mentre parla, occhiali, capelli grigi e sguardo sull'orologio come adesso. Tutto il resto identico.
 
+LAVORO 2 — VIGNETTA 2 (24_vignetta2.png) e LAVORO 4 — VIGNETTA 4 (26_vignetta4.png)
+Parti da v2_attuale.png e da v4_attuale.png. Adesso il busto della tecnica (persona_1.png) è troppo piatto. Deve avere un seno di misura media, naturale per una donna adulta della sua corporatura: la forma si vede sotto la tuta da lavoro chiusa, con le pieghe del tessuto che la seguono in modo credibile, senza enfasi, senza aderenza, senza scollatura. Né piatto né grande: a metà strada. Tutto il resto identico (viso, bocca, guanti, cintura, martello, stetoscopio, posa, il responsabile, motore, luce, colori, inquadratura).
 
-LAVORO 2 — VIGNETTA 2 (21_vignetta2.png) e LAVORO 3 — VIGNETTA 4 (22_vignetta4.png)
-Parti da vignetta2_attuale.png e poi da vignetta4_attuale.png. In tutte e due cambia una sola cosa: il seno della tecnica (persona_1.png) adesso è troppo grande. Rimpiccioliscilo: deve essere solo appena più pieno di una figura magra, naturale e discreto, sotto la tuta da lavoro chiusa e larga, senza nessuna enfasi. La tuta cade dritta dalle spalle, con le pieghe normali.
-Tieni identici: viso, capelli, bocca, guanti bianchi, cintura, martello, stetoscopio, posa, il responsabile, il motore, la luce, i colori e l'inquadratura. Stessa misura di ogni file di partenza (3764×1660 per la vignetta 2, 3764×1652 per la vignetta 4).
-Controllo con Python: confronta ogni immagine nuova con il suo file di partenza: deve cambiare solo il busto della tecnica. Se la misura non è giusta, non deformarla e non tagliarla: scrivilo.
-Nessun testo, nessun balloon.
+LAVORO 3 — VIGNETTA 3 (25_vignetta3.png)
+Parti da v3_attuale.png. Rifai la vignetta in alta risoluzione vera: oggi la metà sinistra è sfocata e stirata. Ridisegna con dettagli netti soprattutto il responsabile che salta indietro (viso di persona_2.png con occhiali e bocca spalancata, mani, gilet, scarpe), il carrello con il portatile, la porta con l'oblò, la mano con il guanto che porge la fattura. Stessa composizione, stesse pose, stessi colori: cambia solo la nitidezza.
+
+Per tutti: solo giallo-arancio, blu-viola, nero e bianco. Nessun testo, nessun balloon. Controllo con Python: rimpicciolita, ogni immagine deve combaciare con il suo file di partenza, salvo la parte corretta.
