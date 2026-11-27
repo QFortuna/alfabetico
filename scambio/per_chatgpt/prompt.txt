@@ -1,7 +1,18 @@
-GitHub: repository QFortuna/alfabetico, branch main. File da usare: scambio/per_chatgpt/vignetta1_attuale.png (= 17_vignetta1.png, 3764×1664), scambio/per_chatgpt/persona_2.png. Cartella di arrivo: scambio/da_chatgpt/2026-11-27_il_conto_2/ (salva come 20_vignetta1.png).
+GitHub: repository QFortuna/alfabetico, branch main. File da usare: scambio/per_chatgpt/vignetta1_attuale.png (= 17_vignetta1.png, 3764×1664), scambio/per_chatgpt/persona_2.png, scambio/per_chatgpt/vignetta2_attuale.png (= 19_vignetta2.png, 3764×1660), scambio/per_chatgpt/vignetta4_attuale.png (= 16_vignetta4.png, 3764×1652), scambio/per_chatgpt/persona_1.png. Cartella di arrivo: scambio/da_chatgpt/2026-11-27_il_conto_2/ (salva come 20_vignetta1.png, 21_vignetta2.png e 22_vignetta4.png).
 
+Ci sono TRE lavori, uno dopo l'altro. Tre immagini separate; push dopo ognuna.
+
+LAVORO 1 — VIGNETTA 1 (20_vignetta1.png)
 Disegna SOLO la vignetta 1. Parti da vignetta1_attuale.png: la posizione del responsabile, vicino all'auto, va bene e resta uguale.
-1. La testa del responsabile (persona_2.png) è ancora troppo grande per il corpo. Rimpiccioliscila di circa il 15%, senza cambiare il corpo: proporzioni adulte naturali, la testa sta circa 7,5–8 volte nell'altezza del corpo, il collo si vede, le spalle sono larghe più di due teste. Viso, capelli grigi, occhiali, bocca aperta mentre parla e sguardo sull'orologio restano come adesso, solo più piccoli.
+1. La testa del responsabile (persona_2.png) è ancora troppo grande per il corpo. Rimpiccioliscila di circa il 15%, senza cambiare il corpo: proporzioni adulte naturali, la testa sta circa 7,5–8 volte nell'altezza del corpo, il collo si vede, le spalle sono larghe più di due teste. Viso, capelli grigi, occhiali e sguardo sull'orologio restano come adesso, solo più piccoli.
+   Il responsabile sta parlando («Due ore che aspettiamo»): la bocca è un po' aperta, a metà di una parola, con le labbra separate che si vedono bene anche in piccolo.
 Tieni identici: tutto il resto della vignetta (corpo, posa, vestiti e posizione del responsabile, carrello, cavo, auto, la tecnica alla porta con i guanti, orologio a muro, banco, luce, colori, stile). Stessa misura, 3764×1664.
-2. Controllo con Python: misura l'immagine e confrontala con vignetta1_attuale.png: deve cambiare solo la testa del responsabile. Se la misura non è 3764×1664, non deformarla e non tagliarla: scrivilo.
+2. Controllo con Python: misura l'immagine e confrontala con vignetta1_attuale.png: devono cambiare solo la testa e la bocca del responsabile. Se la misura non è 3764×1664, non deformarla e non tagliarla: scrivilo.
+Nessun testo, nessun balloon.
+
+
+LAVORO 2 — VIGNETTA 2 (21_vignetta2.png) e LAVORO 3 — VIGNETTA 4 (22_vignetta4.png)
+Parti da vignetta2_attuale.png e poi da vignetta4_attuale.png. In tutte e due cambia una sola cosa: il seno della tecnica (persona_1.png) adesso è troppo grande. Rimpiccioliscilo: deve essere solo appena più pieno di una figura magra, naturale e discreto, sotto la tuta da lavoro chiusa e larga, senza nessuna enfasi. La tuta cade dritta dalle spalle, con le pieghe normali.
+Tieni identici: viso, capelli, bocca, guanti bianchi, cintura, martello, stetoscopio, posa, il responsabile, il motore, la luce, i colori e l'inquadratura. Stessa misura di ogni file di partenza (3764×1660 per la vignetta 2, 3764×1652 per la vignetta 4).
+Controllo con Python: confronta ogni immagine nuova con il suo file di partenza: deve cambiare solo il busto della tecnica. Se la misura non è giusta, non deformarla e non tagliarla: scrivilo.
 Nessun testo, nessun balloon.
