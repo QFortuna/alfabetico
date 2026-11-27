@@ -1,47 +1,9 @@
-GitHub: repository QFortuna/alfabetico, branch main. Nessun file da leggere oltre a questo. Cartella di arrivo: scambio/da_chatgpt/2026-11-27_proposte_officina/.
+GitHub: repository QFortuna/alfabetico, branch main. File da usare: scambio/per_chatgpt/vignetta4_attuale.png (la vignetta 4 di 10_il_conto_2.png, 941×413), scambio/per_chatgpt/persona_1.png, scambio/per_chatgpt/persona_2.png. Cartella di arrivo: scambio/da_chatgpt/2026-11-27_il_conto_2/ (salva come 11_vignetta4.png).
 
-COMPITO: tre infografiche, una per pagina. Non sono fumetti del cast: niente file personaggio.*.webp.
-Situazione: Myroslav presenta al titolare di una piccola officina che vende auto usate tre idee di fumetti a 4 vignette per i loro social. Il titolare deve capire ogni idea in 10 secondi.
+Disegna SOLO la vignetta 4, come un'unica immagine orizzontale. Non disegnare la pagina e non disegnare le vignette 1, 2 e 3.
 
-REGOLE COMUNI (valgono per tutte e tre le pagine)
-- Formato verticale 2:3, alta risoluzione, PNG.
-- Stile infografica pulita e moderna, piatta, con molto spazio bianco. Colori: blu-viola e giallo-arancio a contrasto, più bianco e grigio scuro. Niente foto.
-- Ordine della pagina dall'alto in basso: numero e titolo grande, sottotitolo, un esempio di fumetto in 4 vignette (griglia 2×2, disegno semplice e simpatico, stile fumetto a colori), box «VANTAGGIO», striscia in fondo.
-- Testo SOLO in italiano e SOLO quello scritto qui sotto tra virgolette, parola per parola, senza errori. Nessun altro testo, nessuna scritta inventata.
-- Persone generiche (meccanico in tuta blu, cliente); nessuna persona reale, nessun marchio di auto, nessun logo di social network: per i social usa icone generiche (telefono, cuore, freccia di condivisione).
-- Striscia in fondo uguale su tutte le pagine: icona telefono + «Instagram · Facebook · TikTok — 1 fumetto a settimana».
-
-PAGINA 1 → file 01_auto_della_settimana.png
-Titolo: «1. L'AUTO DELLA SETTIMANA»
-Sottotitolo: «L'auto in vendita racconta la sua storia»
-Vignette:
-1) Un'auto usata nel piazzale, con occhi gentili sui fari. Nuvoletta: «Ho visto tre inverni.»
-2) Primo piano del cofano aperto, motore pulito. Nuvoletta dell'auto: «Il motore? Mai tradito nessuno.»
-3) Un cliente si avvicina curioso, la mano sul tetto dell'auto.
-4) Cartello accanto all'auto con tre righe: «KM» «ANNO» «PREZZO», e sotto: «Vieni a trovarmi!»
-Box VANTAGGIO: «Ogni auto in vendita diventa un post unico, diverso dai soliti annunci.»
-
-PAGINA 2 → file 02_meccanico_filosofo.png
-Titolo: «2. IL MECCANICO FILOSOFO»
-Sottotitolo: «Una battuta a settimana sulla vita in officina»
-Vignette:
-1) Cliente al bancone dell'officina. Nuvoletta: «Quanto costa?»
-2) Il meccanico si gratta il mento, pensieroso, chiave inglese in mano.
-3) Il meccanico, serio come un filosofo greco: «Dipende. Cos'è il costo?»
-4) Il cliente guarda il conto con gli occhi sgranati; il meccanico sorride.
-Box VANTAGGIO: «Simpatia e riconoscibilità. La gente condivide quello che la fa ridere.»
-
-PAGINA 3 → file 03_il_sintomo.png
-Titolo: «3. IL SINTOMO»
-Sottotitolo: «Un consiglio pratico in 4 vignette»
-Vignette, ognuna con una piccola etichetta in alto:
-1) Etichetta «SINTOMO». Cruscotto con una spia arancione accesa.
-2) Etichetta «ERRORE». Il guidatore alza le spalle: «Tanto va ancora…»
-3) Etichetta «CONSEGUENZA». Auto ferma a bordo strada, cofano che fuma, guidatore disperato.
-4) Etichetta «CONSIGLIO». Il meccanico sorride col pollice alzato: «Passa da noi per un controllo.»
-Box VANTAGGIO: «Fiducia. Il cliente vede che sapete spiegare, non solo vendere.»
-Piccola nota sotto il box: «Temi di stagione: batteria e gomme d'inverno, aria condizionata d'estate.»
-
-CONTROLLO FINALE
-Prima di salvare, rileggi ogni scritta lettera per lettera e confrontala con questo file. Se c'è un errore, rifai la pagina.
-Salva le tre pagine in scambio/da_chatgpt/2026-11-27_proposte_officina/ con i nomi indicati, fai commit e push su main.
+1. Parti da vignetta4_attuale.png e cambia una sola cosa: la tecnica (persona_1.png) sta parlando al responsabile. La sua bocca è un po' aperta, a metà di una parola, con le labbra che si vedono separate; l'espressione resta calma e seria, lo sguardo verso di lui.
+2. Formato: stessa inquadratura e stesse proporzioni di vignetta4_attuale.png, ma 4 volte più grande: 3764×1652 pixel, con più dettagli (contorni netti, volti chiari, capelli ciocca per ciocca, mani con cinque dita). È lo stesso disegno, non un'immagine nuova.
+Tieni identici: posizione e grandezza di ogni persona e oggetto, la posa e il dito della tecnica sul motorino, il viso trattenuto del responsabile con gli occhiali, la fattura, i vestiti, la cintura con il martello, il motore, la luce, i colori (solo giallo-arancio, blu-viola, nero e bianco) e lo stile dell'inchiostro.
+3. Controllo con Python: misura l'immagine; rimpicciolita a 941×413 deve combaciare con vignetta4_attuale.png, salvo la bocca della tecnica. Se non combacia, rifalla. Se la misura non è 3764×1652, non deformarla e non tagliarla: scrivilo.
+Nessun testo, nessun balloon.
