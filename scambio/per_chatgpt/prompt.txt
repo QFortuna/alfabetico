@@ -1,10 +1,5 @@
-GitHub: repository QFortuna/alfabetico, branch main. File da usare: scambio/per_chatgpt/scena_blender.py (aggiornato: vignetta 4), scambio/per_chatgpt/scheletro.png (aggiornato), scambio/per_chatgpt/pianta_camere.png. Cartella di arrivo: scambio/da_chatgpt/2026-11-27_il_conto_2/ (salva come 06_il_conto_2.png).
+GitHub: repository QFortuna/alfabetico, branch main. Cartella di arrivo: scambio/da_chatgpt/2026-11-27_il_conto_2/ (salva come 07_il_conto_2.png).
 
-Parti da 05_il_conto_2.png. Le vignette 1, 2 e 3 restano identiche. Rifai solo la vignetta 4.
-
-VIGNETTA 4: stessa camera alta di 05, dal lato opposto dell'auto, sopra il tetto, che guarda in giù nel vano motore aperto. In primo piano, grande e nella luce arancio, il motore con il motorino d'avviamento sul fianco; il cofano alzato fa da cornice scura a sinistra.
-Cambia la posizione del responsabile: adesso sta ACCANTO alla tecnica, sullo stesso lato del vano motore, spalla a spalla, chino anche lui sul motore. Tiene la fattura abbassata in una mano e con gli occhi segue il dito di lei: guarda proprio il punto che lei tocca. La sua faccia: sorpresa e incredula, gli occhiali scesi sul naso.
-La tecnica, a destra di lui, china sul motore: la mano sinistra appoggiata al bordo della carrozzeria, l'indice della mano destra tocca un solo punto piccolo sul motorino, dove ha colpito. Guarda il responsabile, calma e seria. Alla cintura porta attrezzi pende il martello piccolo, con la testa di metallo visibile.
-Il punto toccato dal dito è il centro della vignetta: lì vanno gli sguardi di tutti e due e la luce più forte. Dagli scarichi un filo di fumo: il motore va.
-
-Tieni identici: le vignette 1, 2 e 3, i visi, i capelli, la tuta con la cintura, il gilet, l'auto, la luce e i colori. Poi fai il CONTROLLO della vignetta 4 con scambio/per_chatgpt/scheletro.png.
+Correggi l'ultima pagina, 06_il_conto_2.png. Cambia solo una cosa nella vignetta 4:
+1. Vignetta 4: il responsabile abbassa la testa e gli occhi verso il basso, sul dito della tecnica: le pupille guardano proprio il punto che lei tocca sul motorino, non la camera. Resta la faccia incredula, la bocca aperta, gli occhiali scesi sul naso.
+Tieni identici: tutto il resto della pagina, le vignette 1, 2 e 3, la tecnica, la fattura, il motore, la luce, i colori e l'inquadratura.
