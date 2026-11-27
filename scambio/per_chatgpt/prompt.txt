@@ -1,43 +1,7 @@
-GitHub: repository QFortuna/alfabetico, branch main. File da usare: scambio/per_chatgpt/vignetta3_attuale.png (la vignetta 3, 941×413), scambio/per_chatgpt/k06_t8,6s_v3_hd.png (la parte sinistra della vignetta 3 già in alta risoluzione), scambio/per_chatgpt/persona_1.png, scambio/per_chatgpt/vignetta1_attuale.png (la vignetta 1, 941×416), scambio/per_chatgpt/k02_t1,0s_v1_hd.png (la parte destra della vignetta 1 già in alta risoluzione), scambio/per_chatgpt/persona_2.png. Cartella di arrivo: scambio/da_chatgpt/2026-11-27_il_conto_2/ (salva come 13_vignetta1.png, 14_vignetta3.png, 15_vignetta2.png e 16_vignetta4.png).
-Altri file: scambio/per_chatgpt/vignetta2_attuale.png (la vignetta 2, 941×415), scambio/per_chatgpt/k04_t4,2s_v2_hd.png (la parte centrale della vignetta 2 già in alta risoluzione), scambio/per_chatgpt/vignetta4_hd_attuale.png (la vignetta 4 già in alta risoluzione, 3764×1652).
+GitHub: repository QFortuna/alfabetico, branch main. File da usare: scambio/per_chatgpt/vignetta1_attuale.png (= 17_vignetta1.png, 3764×1664), scambio/per_chatgpt/persona_2.png. Cartella di arrivo: scambio/da_chatgpt/2026-11-27_il_conto_2/ (salva come 20_vignetta1.png).
 
-Ci sono QUATTRO lavori, uno dopo l'altro. Quattro immagini separate; push dopo ognuna.
-
-GUANTI DELLA TECNICA (in tutti e quattro i lavori)
-La tecnica (persona_1.png) porta guanti bianchi di cotone, sottili e puliti, che arrivano al polso, come quelli dei capotreno giapponesi. Le dita si vedono bene, cinque per mano; l'orologio resta visibile sul polso sinistro, sopra il guanto. Nella vignetta 4 il dito che tocca il motorino è bianco e pulito, nella luce arancio. Questo cambio vale anche dove il lavoro dice «tieni identici»: cambiano solo le mani della tecnica.
-
-LAVORO 1 — VIGNETTA 1
-
-Disegna SOLO la vignetta 1, come un'unica immagine orizzontale. Non disegnare la pagina e non disegnare le vignette 2, 3 e 4.
-
-0. Sposta il responsabile e il carrello del portatile più vicino alla supercar: il responsabile sta in piedi subito a destra della coda dell'auto, a circa un passo dalla carrozzeria, con il carrello accanto a lui e il cavo della diagnosi più corto. Essendo più vicino alla camera è un po' più grande nella vignetta, ma sempre con proporzioni naturali, e la coda dell'auto gli fa da riferimento per la misura. La tecnica alla porta resta dov'è.
-1. Correggi le proporzioni del responsabile (persona_2.png, l'uomo accanto al carrello del portatile che guarda l'orologio): la testa è troppo grande per il corpo. Disegnala più piccola, con proporzioni adulte naturali: la testa sta circa 7,5 volte nell'altezza del corpo, le spalle sono larghe circa due teste. Viso, capelli grigi e occhiali come in persona_2.png; posa, gesto dell'orologio e vestiti restano quelli di adesso.
-   Il responsabile sta parlando («Due ore che aspettiamo»): la bocca è un po' aperta, a metà di una parola, con le labbra separate; l'espressione è infastidita e stanca, lo sguardo sull'orologio.
-2. Formato: stessa inquadratura e stesse proporzioni di vignetta1_attuale.png, ma 4 volte più grande: 3764×1664 pixel, con più dettagli (contorni netti, volti chiari, mani con cinque dita, riflessi puliti sull'auto). È lo stesso disegno, non un'immagine nuova. Per la parte destra usa come guida k02_t1,0s_v1_hd.png, ma con la testa del responsabile corretta.
-Tieni identici: la supercar con il cofano chiuso e il cavo della diagnosi, il carrello con il portatile e la croce, la tecnica alla porta con la cassetta, l'orologio a muro, il banco, lo scaffale, le plafoniere, la luce, i colori (solo giallo-arancio, blu-viola, nero e bianco) e lo stile dell'inchiostro.
-3. Controllo con Python: misura l'immagine; rimpicciolita a 941×416 deve combaciare con vignetta1_attuale.png, salvo il responsabile e il carrello, spostati e corretti. Se non combacia, rifalla. Se la misura non è 3764×1664, non deformarla e non tagliarla: scrivilo.
-Nessun testo, nessun balloon.
-
-LAVORO 2 — VIGNETTA 3 (salva come 14_vignetta3.png, push)
-Disegna SOLO la vignetta 3, come un'unica immagine orizzontale, 4 volte più grande di vignetta3_attuale.png: 3764×1652 pixel, con più dettagli. Per la parte sinistra usa come guida k06_t8,6s_v3_hd.png.
-1. Correggi il fumo: adesso il fumo sta per terra sotto la macchina, e non ha senso. Il fumo esce dagli scarichi insieme alle fiamme: nuvole dense e scure che partono proprio dalla bocca degli scarichi, avvolgono le fiamme e si allargano e salgono dietro la coda dell'auto, spinte all'indietro. Sotto l'auto e per terra davanti alle ruote niente fumo. Le fiamme restano il punto più chiaro della vignetta.
-Tieni identici: il responsabile che salta indietro, la tecnica che porge la fattura, il martello, la cintura, l'auto, il cofano, il carrello con il portatile, l'orologio, la luce, i colori (solo giallo-arancio, blu-viola, nero e bianco) e lo stile dell'inchiostro.
-2. Controllo con Python: misura l'immagine; rimpicciolita a 941×413 deve combaciare con vignetta3_attuale.png, salvo il fumo. Se la misura non è 3764×1652, non deformarla e non tagliarla: scrivilo.
-Nessun testo, nessun balloon.
-
-
-FIGURA DELLA TECNICA (per i lavori 3 e 4)
-La tecnica (persona_1.png) ha una corporatura femminile adulta normale, come nella foto: il seno è un po' più pieno di adesso, in modo naturale e discreto, sotto la tuta da lavoro chiusa. La tuta resta larga e da lavoro, con le stesse pieghe; nessuna enfasi, nessuna scollatura, niente aderente.
-
-LAVORO 3 — VIGNETTA 2 (salva come 15_vignetta2.png, push)
-Disegna SOLO la vignetta 2, come un'unica immagine orizzontale, 4 volte più grande di vignetta2_attuale.png: 3764×1660 pixel, con più dettagli. Per la parte centrale usa come guida k04_t4,2s_v2_hd.png.
-1. Cambia solo la figura della tecnica come scritto sopra.
-Tieni identici: il viso e i capelli della tecnica, lo stetoscopio, il martello, la cintura, la posa, il responsabile a braccia incrociate, il cofano, il motore, la luce, i colori (solo giallo-arancio, blu-viola, nero e bianco) e lo stile dell'inchiostro.
-2. Controllo con Python: rimpicciolita a 941×415 deve combaciare con vignetta2_attuale.png, salvo la figura della tecnica. Se la misura non è 3764×1660, non deformarla e non tagliarla: scrivilo.
-Nessun testo, nessun balloon.
-
-LAVORO 4 — VIGNETTA 4 (salva come 16_vignetta4.png, push)
-Parti da vignetta4_hd_attuale.png (3764×1652) e cambia solo la figura della tecnica come scritto sopra.
-Tieni identici: la bocca aperta della tecnica che parla, il viso, i capelli, il dito sul motorino, la cintura con il martello, il responsabile con la fattura e il viso trattenuto, il motore, la luce, i colori e l'inquadratura. Stessa misura, 3764×1652.
-Controllo con Python: deve combaciare con vignetta4_hd_attuale.png, salvo la figura della tecnica.
+Disegna SOLO la vignetta 1. Parti da vignetta1_attuale.png: la posizione del responsabile, vicino all'auto, va bene e resta uguale.
+1. La testa del responsabile (persona_2.png) è ancora troppo grande per il corpo. Rimpiccioliscila di circa il 15%, senza cambiare il corpo: proporzioni adulte naturali, la testa sta circa 7,5–8 volte nell'altezza del corpo, il collo si vede, le spalle sono larghe più di due teste. Viso, capelli grigi, occhiali, bocca aperta mentre parla e sguardo sull'orologio restano come adesso, solo più piccoli.
+Tieni identici: tutto il resto della vignetta (corpo, posa, vestiti e posizione del responsabile, carrello, cavo, auto, la tecnica alla porta con i guanti, orologio a muro, banco, luce, colori, stile). Stessa misura, 3764×1664.
+2. Controllo con Python: misura l'immagine e confrontala con vignetta1_attuale.png: deve cambiare solo la testa del responsabile. Se la misura non è 3764×1664, non deformarla e non tagliarla: scrivilo.
 Nessun testo, nessun balloon.
