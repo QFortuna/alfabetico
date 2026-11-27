@@ -6,12 +6,15 @@ Due repository, due compiti
 
 Cartelle
 - scambio/per_chatgpt/ — Claude mette qui i file del fumetto in corso: prompt.txt, scena_blender.py (il codice della scena), scheletro.png (l'immagine dello scheletro), la pianta delle camere. ChatGPT disegna dal codice, che ha più informazioni; l'immagine dello scheletro serve solo per il controllo finale della pagina (regola del 26/11/2026). Ogni invio sostituisce i file precedenti.
-- scambio/da_chatgpt/<AAAA-MM-GG>_<titolo>/ — ChatGPT salva qui, in PNG, ogni immagine che crea o corregge (<NN>_<cosa>.png). La cartella la scrive prompt.txt.
+- scambio/da_chatgpt/ — ChatGPT salva qui, direttamente, in PNG, ogni immagine che crea o corregge (<NN>_<cosa>.png). Mai sottocartelle.
+
+Cartella pulita (regola del 27/11/2026)
+- Prima di OGNI invio Claude svuota tutta scambio/per_chatgpt/ e tutta scambio/da_chatgpt/, poi mette solo prompt.txt e i file di quel compito. In cartella c'è solo la versione in corso; i file vecchi restano nella storia di git.
 
 Come funziona
 - Myroslav scrive a ChatGPT solo «GitHub»: ChatGPT legge scambio/per_chatgpt/prompt.txt e lo esegue, leggendo i file che il prompt nomina.
 - Poi Myroslav scrive a Claude «guarda file».
-- Alla fine di ogni fumetto Claude copia i sorgenti nell'archivio privato e svuota scambio/per_chatgpt/ e scambio/da_chatgpt/: il repository è pubblico, quindi qui resta solo il lavoro in corso.
+- Alla fine di ogni fumetto Claude copia i sorgenti nell'archivio privato: il repository è pubblico, quindi qui resta solo il lavoro in corso.
 
 Branch
 - Usare sempre main (il branch predefinito del repository è un altro).
