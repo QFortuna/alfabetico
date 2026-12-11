@@ -4,7 +4,11 @@
 // la profondità sposta a destra e leggermente in basso (si vede il lato destro e la faccia inferiore).
 (function (root) {
   let U = 35;                  // lato di un cubo in unità SVG
-  const DX = 0.45, DY = 0.14;  // spostamento per unità di profondità
+  // Regola unica di prospettiva: l'occhio è all'altezza del suolo.
+  // La profondità y sposta a destra di DX per unità e "schiaccia" l'altezza verso la linea del suolo:
+  // z_schermo = z * D / (D + y). Così la faccia inferiore di una barra è invisibile a terra
+  // e diventa più spessa man mano che la barra sta più in alto, come sulle carte vere.
+  const DX = 0.45, D = 25;
   const W = 640, H = 420;      // dimensione della carta intera
   const GX = 320, GY = 318;    // origine della scena (centro orizzontale, linea del suolo)
   let OFF = 0;
@@ -30,21 +34,21 @@
     return { c, x0: x, y0: y, z0: z,
       x1: x + (ax === 'x' ? L : 1), y1: y + (ax === 'y' ? L : 1), z1: z + (ax === 'z' ? L : 1) };
   }
-  const P = (x, y, z) => [GX + OFF + U * (x + DX * y), GY - U * z + U * DY * y];
+  const P = (x, y, z) => [GX + OFF + U * (x + DX * y), GY - U * z * D / (D + y)];
   const pts = a => a.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ');
 
-  // Quale barra è più vicina all'occhio? Per ogni punto dello schermo dove le proiezioni di A e B si
-  // sovrappongono, prendo la profondità a cui il raggio entra in ciascuna barra (profondità = y lungo il raggio).
-  // Schermo: sx = x + DX*y, sz = z - DY*y (sz verso l'alto). Raggio a (sx,sz) fissati: al crescere di y
-  // si va indietro e leggermente in alto.
+  // Quale barra è più vicina all'occhio? Per ogni punto dello schermo (sx, sz) dove le proiezioni di A e B
+  // si sovrappongono, il raggio visivo è l'insieme dei punti con x = sx - DX*y e z = sz*(D+y)/D;
+  // prendo la profondità y a cui entra in ciascuna barra: la più piccola sta davanti.
   function entry(B, sx, sz) {
-    const lo = Math.max(B.y0, (sx - B.x1) / DX, (B.z0 - sz) / DY);
-    const hi = Math.min(B.y1, (sx - B.x0) / DX, (B.z1 - sz) / DY);
+    if (sz <= 0) return null;
+    const lo = Math.max(B.y0, (sx - B.x1) / DX, B.z0 * D / sz - D);
+    const hi = Math.min(B.y1, (sx - B.x0) / DX, B.z1 * D / sz - D);
     return lo < hi - 1e-9 ? lo : null;
   }
   function votes(A, B) {
     const sx0 = Math.max(A.x0 + DX * A.y0, B.x0 + DX * B.y0), sx1 = Math.min(A.x1 + DX * A.y1, B.x1 + DX * B.y1);
-    const sz0 = Math.max(A.z0 - DY * A.y1, B.z0 - DY * B.y1), sz1 = Math.min(A.z1 - DY * A.y0, B.z1 - DY * B.y0);
+    const sz0 = Math.max(A.z0 * D / (D + A.y1), B.z0 * D / (D + B.y1)), sz1 = Math.min(A.z1 * D / (D + A.y0), B.z1 * D / (D + B.y0));
     let a = 0, b = 0;
     if (sx1 <= sx0 || sz1 <= sz0) return { a, b };
     const STEP = 0.06;
@@ -92,7 +96,7 @@
     const raw = parse(card.r).map(box);
     let mn = 1e9, mx = -1e9, hz = 0;
     raw.forEach(b => { mn = Math.min(mn, b.x0 + DX * b.y0); mx = Math.max(mx, b.x1 + DX * b.y1); hz = Math.max(hz, b.z1); });
-    U = autoscale ? Math.min(35, 270 / (hz + DY * 2), 520 / (mx - mn)) : 35;
+    U = autoscale ? Math.min(35, 270 / (hz + 0.3), 520 / (mx - mn)) : 35;
     OFF = autoscale ? -U * (mn + mx) / 2 : 0;
     return { boxes: order(raw), mn, mx, hz };
   }
@@ -118,7 +122,7 @@
   function sceneSvg(card, aspect) {
     const { boxes, mn, mx, hz } = prep(card, false);
     const fx0 = GX + U * mn, fx1 = GX + U * mx, fw = fx1 - fx0;
-    const fy0 = GY - U * hz, fy1 = GY + U * DY * 1.2, fh = fy1 - fy0;
+    const fy0 = GY - U * hz, fy1 = GY + 2, fh = fy1 - fy0;
     const FILL = 0.74;                                   // quota della finestra occupata dalla figura
     const vw = Math.max(fw / FILL, (fh / FILL) * aspect), vh = vw / aspect;
     const cx = (fx0 + fx1) / 2, cy = fy0 + fh / 2;
