@@ -4,6 +4,14 @@
   const stage = document.getElementById('stage');
   const info = document.getElementById('info');
   let deck = [], last = -1, shown = 0, cur = 0;
+  let t0 = 0, somma = 0; // istante in cui è apparsa la carta corrente; somma dei tempi delle carte già finite
+  const media = document.getElementById('media');
+  function fmt(ms) {
+    const s = ms / 1000;
+    if (s < 60) return s.toFixed(1).replace('.', ',') + ' s';
+    const m = Math.floor(s / 60);
+    return m + ':' + String(Math.round(s - m * 60)).padStart(2, '0');
+  }
 
   // disegna la carta corrente adattandola alle dimensioni attuali della finestra
   function draw() {
@@ -26,11 +34,15 @@
   }
 
   function next() {
-    if (!deck.length) { deck = shuffle(); shown = 0; }
+    const ora = performance.now();
+    if (!deck.length) { deck = shuffle(); shown = 0; somma = 0; } // nuovo giro: la media riparte da zero
+    else { somma += ora - t0; }
+    t0 = ora;
     const i = deck.pop(); last = i; shown++;
     cur = i; draw();
     stage.classList.remove('nuova'); void stage.offsetWidth; stage.classList.add('nuova');
     info.textContent = shown + ' / ' + CARDS.length;
+    media.textContent = shown > 1 ? 'media ' + fmt(somma / (shown - 1)) + ' a carta' : '';
   }
 
   // Browsers allow fullscreen only after a user gesture: the first tap enters it.
