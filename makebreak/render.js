@@ -109,7 +109,9 @@
       <rect x="22" y="${GY}" width="${W - 44}" height="${H - 20 - GY}" fill="#f0b25f" opacity=".75"/>
       <line x1="22" y1="${GY}" x2="${W - 22}" y2="${GY}" stroke="#222" stroke-width="2"/>
       <g font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="30" fill="#1f6fd6">
-        <text x="52" y="66">${card.d}</text><text x="${W - 70}" y="66">${card.d}</text></g>${barsSvg(boxes)}</svg>`;
+        <text x="52" y="66">${card.d}</text><text x="${W - 70}" y="66">${card.d}</text></g>
+      <clipPath id="${id}c"><rect x="0" y="0" width="${W}" height="${GY + 1}"/></clipPath>
+      <g clip-path="url(#${id}c)">${barsSvg(boxes)}</g></svg>`;
   }
 
   // Scena a tutta finestra: la figura riempie lo spazio. aspect = larghezza/altezza del contenitore.
@@ -132,7 +134,8 @@
       <g font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="${fs.toFixed(1)}" fill="#1f6fd6">
         <text x="${(vx + fs * 0.7).toFixed(1)}" y="${(vy + fs * 1.5).toFixed(1)}">${card.d}</text>
         <text x="${(vx + vw - fs * 1.4).toFixed(1)}" y="${(vy + fs * 1.5).toFixed(1)}">${card.d}</text></g>
-      ${barsSvg(boxes)}</svg>`;
+      <clipPath id="${id}c"><rect x="${(vx - 5).toFixed(1)}" y="${(vy - 5).toFixed(1)}" width="${(vw + 10).toFixed(1)}" height="${(GY + 1 - vy + 5).toFixed(1)}"/></clipPath>
+      <g clip-path="url(#${id}c)">${barsSvg(boxes)}</g></svg>`;
   }
 
   const api = { cardSvg, sceneSvg, parse, COL, W, H, cicli: 0 };
