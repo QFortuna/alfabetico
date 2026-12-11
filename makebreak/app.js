@@ -33,7 +33,13 @@
     info.textContent = shown + ' / ' + CARDS.length;
   }
 
-  stage.addEventListener('click', next);
+  // Browsers allow fullscreen only after a user gesture: the first tap enters it.
+  function goFull() {
+    const el = document.documentElement;
+    if (document.fullscreenElement || !el.requestFullscreen) return;
+    el.requestFullscreen({ navigationUI: 'hide' }).catch(() => {});
+  }
+  stage.addEventListener('click', () => { goFull(); next(); });
   document.addEventListener('keydown', e => {
     if (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowRight') { e.preventDefault(); next(); }
   });
