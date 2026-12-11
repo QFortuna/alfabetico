@@ -3,7 +3,6 @@
 (function () {
   const stage = document.getElementById('stage');
   const info = document.getElementById('info');
-  const btn = document.getElementById('altra');
   let deck = [], last = -1, shown = 0, cur = 0;
 
   // disegna la carta corrente adattandola alle dimensioni attuali della finestra
@@ -34,7 +33,6 @@
     info.textContent = shown + ' / ' + CARDS.length;
   }
 
-  btn.addEventListener('click', next);
   stage.addEventListener('click', next);
   document.addEventListener('keydown', e => {
     if (e.key === ' ' || e.key === 'Enter' || e.key === 'ArrowRight') { e.preventDefault(); next(); }

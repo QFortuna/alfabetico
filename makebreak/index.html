@@ -26,28 +26,20 @@
   @keyframes entra { from { opacity: 0; transform: scale(.97); } to { opacity: 1; transform: none; } }
   @media (prefers-reduced-motion: reduce) { #stage.nuova svg { animation: none; } }
   footer { padding: 6px 12px 14px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
-  button {
-    font: inherit; font-weight: 800; font-size: 1.25rem; letter-spacing: .01em;
-    width: min(100%, 460px); min-height: 60px; border: 0; border-radius: 16px;
-    background: #ffd23f; color: #3b2300; box-shadow: 0 4px 0 #b88a00; cursor: pointer;
-  }
-  button:active { transform: translateY(3px); box-shadow: 0 1px 0 #b88a00; }
-  button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
   #info { color: #e9d3b0; font-size: .85rem; min-height: 1.1em; }
   @media (orientation: landscape) and (max-height: 520px) {
-    footer { padding: 4px 12px 8px; } button { min-height: 48px; font-size: 1.05rem; }
+    footer { padding: 2px 12px 6px; }
   }
 </style>
 </head>
 <body>
-  <main id="stage" aria-live="polite"></main>
+  <main id="stage" aria-live="polite" role="button" tabindex="0" aria-label="Tocca per la prossima carta"></main>
   <footer>
-    <button id="altra" type="button">🎲 Carta casuale</button>
     <div id="info"></div>
   </footer>
   <noscript>Serve JavaScript per mostrare le carte.</noscript>
-  <script src="cards.js?v=4"></script>
-  <script src="render.js?v=4"></script>
-  <script src="app.js?v=4"></script>
+  <script src="cards.js?v=5"></script>
+  <script src="render.js?v=5"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>
