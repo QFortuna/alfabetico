@@ -33,24 +33,41 @@
   const P = (x, y, z) => [GX + OFF + U * (x + DX * y), GY - U * z + U * DY * y];
   const pts = a => a.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ');
 
-  // true se A sta davanti a B (A copre B). La camera vede i lati davanti (y piccolo), destro (x grande) e sotto (z piccolo).
-  function front(A, B) {
-    if (A.y1 <= B.y0) return true;
-    if (B.y1 <= A.y0) return false;
-    if (A.x0 >= B.x1) return true;
-    if (B.x0 >= A.x1) return false;
-    if (A.z1 <= B.z0) return true;
-    return false;
+  // Quale barra è più vicina all'occhio? Per ogni punto dello schermo dove le proiezioni di A e B si
+  // sovrappongono, prendo la profondità a cui il raggio entra in ciascuna barra (profondità = y lungo il raggio).
+  // Schermo: sx = x + DX*y, sz = z - DY*y (sz verso l'alto). Raggio a (sx,sz) fissati: al crescere di y
+  // si va indietro e leggermente in alto.
+  function entry(B, sx, sz) {
+    const lo = Math.max(B.y0, (sx - B.x1) / DX, (B.z0 - sz) / DY);
+    const hi = Math.min(B.y1, (sx - B.x0) / DX, (B.z1 - sz) / DY);
+    return lo < hi - 1e-9 ? lo : null;
+  }
+  function votes(A, B) {
+    const sx0 = Math.max(A.x0 + DX * A.y0, B.x0 + DX * B.y0), sx1 = Math.min(A.x1 + DX * A.y1, B.x1 + DX * B.y1);
+    const sz0 = Math.max(A.z0 - DY * A.y1, B.z0 - DY * B.y1), sz1 = Math.min(A.z1 - DY * A.y0, B.z1 - DY * B.y0);
+    let a = 0, b = 0;
+    if (sx1 <= sx0 || sz1 <= sz0) return { a, b };
+    const STEP = 0.06;
+    for (let sx = sx0 + STEP / 2; sx < sx1; sx += STEP) for (let sz = sz0 + STEP / 2; sz < sz1; sz += STEP) {
+      const ea = entry(A, sx, sz), eb = entry(B, sx, sz);
+      if (ea === null || eb === null) continue;
+      if (ea < eb - 1e-9) a++; else if (eb < ea - 1e-9) b++;
+    }
+    return { a, b };
   }
   // ordine di disegno: prima le barre più lontane
   function order(boxes) {
     const n = boxes.length;
-    const needs = boxes.map((A, i) => boxes.map((B, j) => (i !== j && front(A, B)) ? j : -1).filter(j => j >= 0));
+    const needs = boxes.map(() => new Set());   // needs[i] = barre che devono essere disegnate prima di i (stanno dietro)
+    for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
+      const v = votes(boxes[i], boxes[j]);
+      if (v.a > v.b) needs[i].add(j); else if (v.b > v.a) needs[j].add(i);
+    }
     const out = [], done = Array(n).fill(false);
     for (let k = 0; k < n; k++) {
       let pick = -1;
-      for (let i = 0; i < n && pick < 0; i++) if (!done[i] && needs[i].every(j => done[j])) pick = i;
-      if (pick < 0) for (let i = 0; i < n && pick < 0; i++) if (!done[i]) pick = i;
+      for (let i = 0; i < n && pick < 0; i++) if (!done[i] && [...needs[i]].every(j => done[j])) pick = i;
+      if (pick < 0) { api.cicli++; for (let i = 0; i < n && pick < 0; i++) if (!done[i]) pick = i; }
       done[pick] = true; out.push(boxes[pick]);
     }
     return out;
@@ -118,6 +135,6 @@
       ${barsSvg(boxes)}</svg>`;
   }
 
-  const api = { cardSvg, sceneSvg, parse, COL, W, H };
+  const api = { cardSvg, sceneSvg, parse, COL, W, H, cicli: 0 };
   if (typeof module !== 'undefined') module.exports = api; else root.MB = api;
 })(typeof window !== 'undefined' ? window : globalThis);
