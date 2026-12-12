@@ -5,3 +5,7 @@
 This page is only an **automatic card picker**. It shows one random card from the 60 in my copy, full screen. Tap the picture to get the next one. No repeats until all 60 have been shown. That's it.
 
 *Unofficial personal tool, not affiliated with Ravensburger.*
+
+**Open:** [qfortuna.github.io/apps/makebreak/](https://qfortuna.github.io/apps/makebreak/)
+
+Part of the [apps](../) collection.
