@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4a24f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Make 'n' Break — carta casuale</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    display: flex; flex-direction: column; background: #5a3a1c;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+    user-select: none; -webkit-user-select: none; overscroll-behavior: none;
+  }
+  #stage { flex: 1; min-height: 0; padding: 10px; cursor: pointer; }
+  #stage svg { display: block; width: 100%; height: 100%; border-radius: 22px; box-shadow: 0 8px 18px rgba(0,0,0,.45); }
+  #stage.nuova svg { animation: entra .22s ease-out; }
+  @keyframes entra { from { opacity: 0; transform: scale(.97); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { #stage.nuova svg { animation: none; } }
+  footer { padding: 6px 12px 14px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  #info { color: #e9d3b0; font-size: .85rem; min-height: 1.1em; }
+  @media (orientation: landscape) and (max-height: 520px) {
+    footer { padding: 2px 12px 6px; }
+  }
+</style>
+</head>
+<body>
+  <main id="stage" aria-live="polite" role="button" tabindex="0" aria-label="Tocca per la prossima carta"></main>
+  <footer>
+    <div id="info"></div>
+  </footer>
+  <noscript>Serve JavaScript per mostrare le carte.</noscript>
+  <script src="cards.js?v=8"></script>
+  <script src="render.js?v=8"></script>
+  <script src="app.js?v=8"></script>
+</body>
+</html>
